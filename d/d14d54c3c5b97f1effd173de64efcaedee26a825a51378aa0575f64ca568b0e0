@@ -1,0 +1,66 @@
+JARVIS 0.8 - sesle ve telefondan bilgisayar kullanma
+
+KURULUM (bir kez)
+1. Zip'i BUTUN OLARAK bir klasore cikar (ornek: Belgeler\Jarvis). "kulak" klasoru Jarvis.exe'nin yaninda kalmali. Sonra Jarvis.exe'ye cift tikla.
+2. Windows "Bilinmeyen yayimci" derse: Ek bilgi > Yine de calistir. (Program imzali degil.)
+3. Guvenlik duvari sorarsa yalnizca "Ozel aglar" kutusunu isaretle, izin ver.
+4. Acilan sayfadaki kareyi telefonun kamerasiyla okut, Baglan'a bas. Telefon ayni Wi-Fi'da olmali.
+5. Video kesmek icin PowerShell'e yaz:  winget install Gyan.FFmpeg   Bitince Jarvis'i kapatip ac.
+
+BILGISAYAR BASINDA SESLE
+1. Acilan sayfada "Dinleme penceresini ac", sonra "Dinlemeyi baslat".
+2. Ilk seferde "Sesime alis"a bas, dort kez "Jarvis" de.
+3. "Jarvis, Chrome'u ac" / "Jarvis, sesi kis" / "Jarvis, YouTube'da ... ara" / "Jarvis, yaz ..."
+   Bir komuttan sonra 6 saniye boyunca "Jarvis" demeden devam edebilirsin.
+- Art arda: "Jarvis, Chrome'u ac ve YouTube'da ... ara"    Tekrar: "uc kere geri al", "bir daha"
+- Tiklamak: "Jarvis, numaralari goster", sonra "uc numara". Dugme adiyla: "Kaydet'e tikla"
+- Pencere: "Chrome'u sola al", "Premiere'i saga al"
+- Bilgi: "saat kac", "bugun gunlerden ne", "sarj kac", "gunaydin"
+- Hatirlatma: "on dakika sonra cayi hatirlat", "saat sekizde ilaci hatirlat"
+- Not: "not al ...", "notlarimi oku", "notlarimi ac" (Belgeler > Jarvis notlari.txt)
+- Dosya: "son videoyu ac", "indirilenleri ac"
+- Ses bilgisayarin icinde yaziya cevrilir, internete cikmaz, kaydedilmez.
+- Video seslendirirken "Jarvis, dinlemeyi birak" de.
+
+TELEFONDAN KULLANIM
+- Cekirdege dokun ve konus, ya da klavye simgesine basip yaz.
+- "Son videoyu telefona at"
+- "Tatil videosunu 10. saniyeden 45. saniyeye kadar kes"
+- "Son videonun ilk 5 saniyesini cikar"
+- "Chrome'u ac"
+- "Son videoyu dikey yap" / "kucult" / "sesini ayir"
+- "Ekrani goster"
+- "Sesi kis", "muzigi durdur", "sonraki sarki"
+- "Bilgisayari kilitle", "bilgisayari kapat" (kapatmadan once sorar: "evet yap" ya da "hayir" de)
+- Alttaki yukari ok: telefondan bilgisayara dosya atar. Indirilenler > Telefondan klasorune gelir.
+- Windows acilinca kendiliginden baslasin istersen bilgisayar sayfasindaki kutuyu isaretle.
+
+HIZ
+- Ilk acilista Jarvis bilgisayarini olcer: NVIDIA, Intel, AMD ekran karti ya da islemci, hangisi hizliysa onu secer.
+- Mumkunse kesimde goruntuyu hic islemez, dogrudan kopyalar: cok hizlidir ve kalite dusmez.
+- "Aninda kes": basi en yakin uygun kareye kaydirir, birkac saniye oynayabilir.
+
+BILGISAYAR SAYFASINDAN ACILANLAR (http://localhost:8765/pc)
+- Rutinler: "kurguya basla" deyince birkac isi birden yapar.
+- Yapay zeka beyni: istege bagli ve ucretli. Kapali gelir.
+- Evin disindan baglanma: Tailscale ile.
+
+GUNCELLEME
+Yeni surum cikinca Jarvis haber verir. "Jarvis, guncelle" de ya da bilgisayar sayfasindaki Guncelle dugmesine bas.
+Sen onaylamadan hicbir sey indirmez. Yeni surum acilmazsa eskisine kendisi doner.
+
+ESKI SURUMDEN GECIS
+Yeni zip'i cikar, icindeki Jarvis.exe'yi ac. Eskisini kendisi kapatir, ayarlarin ve telefonun aynen kalir.
+
+GUVENLIK
+- Yalnizca eslestirdigin telefon komut verebilir.
+- Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
+- Telefondan program dosyasi (exe, bat gibi) kabul etmez.
+- Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
+  (Chrome'da Google, iPhone'da Apple).
+- Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
+
+Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), Saira yazi tipi.
+
+Sesli cevap icin Windows'ta Turkce ses gerekir: Ayarlar > Zaman ve dil > Konusma > Ses ekle > Turkce.

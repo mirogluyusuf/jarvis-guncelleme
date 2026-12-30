@@ -1,0 +1,104 @@
+{
+ "surum": "0.8",
+ "notlar": [
+  "Jarvis artık kendini güncelliyor",
+  "Bilgisayarı kapatırken onay “evet yap” oldu"
+ ],
+ "dosyalar": [
+  {
+   "yol": "Jarvis.exe",
+   "boy": 13257216,
+   "sha256": "fc202c53cc2211c56adda1926495b538dc56fc754c023b52d3af9883e6af23a4"
+  },
+  {
+   "yol": "OKU.txt",
+   "boy": 3814,
+   "sha256": "d14d54c3c5b97f1effd173de64efcaedee26a825a51378aa0575f64ca568b0e0"
+  },
+  {
+   "yol": "kulak/libgcc_s_seh-1.dll",
+   "boy": 606425,
+   "sha256": "201bf8a54ebb490f93ea4beb20740a483bf67036b90b5720f32d0c746a72d1e9"
+  },
+  {
+   "yol": "kulak/libstdc++-6.dll",
+   "boy": 26619146,
+   "sha256": "a1d96a848a567d7657e152cfe92e2fd62da412968cc11ec8bdb04bf20ebc5747"
+  },
+  {
+   "yol": "kulak/libvosk.dll",
+   "boy": 26447872,
+   "sha256": "9331c2f6a32cf77141af27c9750e79532718f51bbc2e3cea3c60f14ca4251e4e"
+  },
+  {
+   "yol": "kulak/libwinpthread-1.dll",
+   "boy": 366907,
+   "sha256": "92caeb8a4ea281c674003462a233f3b445b685b0a6f93eb11254feda2dda9cde"
+  },
+  {
+   "yol": "kulak/model/Gr.fst",
+   "boy": 22638543,
+   "sha256": "b0611e9818dcdaea7e51f13ed6ee0abf0a7865ea65e0a4a54b8286e200c759f0"
+  },
+  {
+   "yol": "kulak/model/HCLr.fst",
+   "boy": 14343546,
+   "sha256": "5191cc99a52b8f79a783a612ffbcbcae6e640ee171c1c500fccdd98f03cb17c8"
+  },
+  {
+   "yol": "kulak/model/README",
+   "boy": 15,
+   "sha256": "4b76b761e390454df561f0c9fc47116f32f5d0ae041010697dbc019407f24050"
+  },
+  {
+   "yol": "kulak/model/disambig_tid.int",
+   "boy": 35,
+   "sha256": "fef531486c5f4899fa68d6ef75c6d6decb57adfa371021e601b3d45cc5e29f4e"
+  },
+  {
+   "yol": "kulak/model/final.mdl",
+   "boy": 13304273,
+   "sha256": "229b73463581b05a60609e5e54d3c6bb84973a37c5055218d2c587e85b2dbfd8"
+  },
+  {
+   "yol": "kulak/model/ivector/final.dubm",
+   "boy": 168048,
+   "sha256": "9e86190477f50741674b4c57269fcafc3f6b26b7f3cc7dc1c6c172ef1297ba04"
+  },
+  {
+   "yol": "kulak/model/ivector/final.ie",
+   "boy": 8288887,
+   "sha256": "952cabf753b82d2d2686f473ac4f60776d65120f198a90cbbd469a39f9d0b9d5"
+  },
+  {
+   "yol": "kulak/model/ivector/final.mat",
+   "boy": 22575,
+   "sha256": "f9527f42cfa22bacc8134177b8d77078d7c2b850c187809c5238d6bfd3665a2e"
+  },
+  {
+   "yol": "kulak/model/ivector/global_cmvn.stats",
+   "boy": 550,
+   "sha256": "8ded5e19b6ca89744c8cc5002ea3de55910fca18b15bec0be4badbb4e973575f"
+  },
+  {
+   "yol": "kulak/model/ivector/online_cmvn.conf",
+   "boy": 95,
+   "sha256": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe"
+  },
+  {
+   "yol": "kulak/model/ivector/splice.conf",
+   "boy": 35,
+   "sha256": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756"
+  },
+  {
+   "yol": "kulak/model/mfcc.conf",
+   "boy": 82,
+   "sha256": "42b1450e80757f2702bd640ff6c0aa4b3809610754f883bac6fd26eea2699107"
+  },
+  {
+   "yol": "kulak/model/word_boundary.int",
+   "boy": 1311,
+   "sha256": "876fef2ab58a0aedc814fb7032fd6a1d3ec3b58825dfcba0657f542d2423b5e2"
+  }
+ ]
+}
