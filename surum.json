@@ -1,19 +1,20 @@
 {
- "surum": "0.8",
+ "surum": "0.9",
  "notlar": [
-  "Jarvis artık kendini güncelliyor",
-  "Bilgisayarı kapatırken onay “evet yap” oldu"
+  "Kurgu modu: Premiere ve CapCut'ta Jarvis demeden kes, sar, sil",
+  "Seçtiğin yazıyı okur, arar, not alır",
+  "Tek dosyayla kurulum"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 13257216,
-   "sha256": "fc202c53cc2211c56adda1926495b538dc56fc754c023b52d3af9883e6af23a4"
+   "boy": 13296128,
+   "sha256": "e99e4f40f2ee0d810becb629c239caa799fcd9aa70c7a5d1cf7742bc4b578f6a"
   },
   {
    "yol": "OKU.txt",
-   "boy": 3814,
-   "sha256": "d14d54c3c5b97f1effd173de64efcaedee26a825a51378aa0575f64ca568b0e0"
+   "boy": 4237,
+   "sha256": "1361bfd4839d7fa8d61037d04c81481742e4f0fb48194aa4933de763c3240f7b"
   },
   {
    "yol": "kulak/libgcc_s_seh-1.dll",
