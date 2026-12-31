@@ -1,20 +1,55 @@
 {
- "surum": "1.0",
+ "surum": "1.1",
  "notlar": [
-  "Kareleri göster: Premiere ve CapCut dahil her yere sesle tıkla, sürükle",
-  "Buraya … de: düğmelere kendi adını ver",
-  "Beni izle: bir işi bir kez göster, adını söyleyince yapsın"
+  "Yeni kulak: cümleleri çok daha doğru anlıyor",
+  "Dikte: “yazmaya başla” de, konuştuğunu yazsın",
+  "Windows klasör adında ğ, ı, ş olunca sağır kalma hatası düzeldi"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 13386752,
-   "sha256": "d8c8290b912a8219e367b55de52a2e1758fad293069160661fed4d324b37756e"
+   "boy": 13443072,
+   "sha256": "15ab6be27bf0762c43f3a1d092a92c725f42c800fbd538bee4e8784bb0188076"
   },
   {
    "yol": "OKU.txt",
-   "boy": 5002,
-   "sha256": "bed4c74e3c763c4e47e17a3fa2f0b236582920588d62b27ca72b20321aac5529"
+   "boy": 5426,
+   "sha256": "ada73b78bc3a59d157647ce1096f6015a5c2d003ce4d96cad008792828df8adb"
+  },
+  {
+   "yol": "kulak/keskin/bpe.vocab",
+   "boy": 8278,
+   "sha256": "694c8985db01daef1708319095edd61c71b17d2e0d071c4f58472d5164726984"
+  },
+  {
+   "yol": "kulak/keskin/decoder.int8.onnx",
+   "boy": 278030,
+   "sha256": "f856a1dc35983cb9090d7f1db9b39c1d38e8ff0b5838f37f6d1f05975c8f8e1d"
+  },
+  {
+   "yol": "kulak/keskin/encoder.int8.onnx",
+   "boy": 28150751,
+   "sha256": "f997550f7db7da936efdb636d4de8f698dde94673541bfc00d582799276d1646"
+  },
+  {
+   "yol": "kulak/keskin/joiner.int8.onnx",
+   "boy": 163417,
+   "sha256": "560df254116a1c614c427626774ef66d6bb3fbda3eaa0d3d602ce3eae3a04980"
+  },
+  {
+   "yol": "kulak/keskin/onnxruntime.dll",
+   "boy": 17799168,
+   "sha256": "7f66f939a881baf4f46a2216496798edf4a1429878b646d12674aa62f27d8a25"
+  },
+  {
+   "yol": "kulak/keskin/sherpa-onnx-c-api.dll",
+   "boy": 5864960,
+   "sha256": "ed3560d8abd22766f97c873c00e51701fa92be2a2b9a20646e21a8cde681fb6a"
+  },
+  {
+   "yol": "kulak/keskin/tokens.txt",
+   "boy": 5739,
+   "sha256": "d76b4d3fed0e7a6cd9f3d1f294a86dd8e1eb0fdc92454577d3d8b9ca30a01557"
   },
   {
    "yol": "kulak/libgcc_s_seh-1.dll",

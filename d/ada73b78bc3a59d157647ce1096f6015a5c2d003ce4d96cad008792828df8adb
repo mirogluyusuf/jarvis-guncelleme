@@ -1,4 +1,4 @@
-JARVIS 0.9 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.1 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -17,6 +17,15 @@ BILGISAYAR BASINDA SESLE
   "kes", "oncesini sil", "sonrasini sil", "parcayi sil", "geri sar", "ileri sar", "basa sar", "sona sar",
   "isaret koy", "oynat", "durdur", "geri al", "bir daha", "kaydet". Bitince "kurgu modunu kapat".
   Programin kendi kisayollarini degistirdiysen bazilari tutmaz.
+- Istedigin yere tiklamak (Premiere, CapCut dahil): "Jarvis, kareleri goster", sonra kareleri art arda soyle: "bes iki yedi tikla".
+  "bir geri" bir adim doner. Suruklemek: yeri sec, "buradan tut" de, yeni yeri sec, "buraya birak" de.
+- Dugmeye ad vermek: fareyi ustune getir, "Jarvis, buraya renk dugmesi de" de. Sonra: "Jarvis, renk dugmesine tikla".
+- Is ogretmek: "Jarvis, beni izle" de, isi yap, "Jarvis, izlemeyi bitir" de, "Jarvis, buna ... de" diye adini koy.
+  Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
+  Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
+  Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+- Dikte: "Jarvis, yazmaya basla" de, konustugunu imlecin oldugu yere yazar. Sayilari rakama cevirir, cumle basini buyutur.
+  "nokta", "virgul", "soru isareti", "yeni satir", "tirnak ac", "bunu sil", "mesaji gonder". Bitince "yazmayi bitir".
 - Secili yazi: "Jarvis, bunu oku" (Esc susturur), "bunu ara", "bunu not al"
 - Tiklamak: "Jarvis, numaralari goster", sonra "uc numara". Dugme adiyla: "Kaydet'e tikla"
 - Pencere: "Chrome'u sola al", "Premiere'i saga al"
@@ -66,6 +75,7 @@ GUVENLIK
   (Chrome'da Google, iPhone'da Apple).
 - Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
 
-Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), Saira yazi tipi.
+Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), sherpa-onnx (github.com/k2-fsa/sherpa-onnx, Apache 2.0),
+ONNX Runtime (Microsoft, MIT), zipformer-asr-turkish-v1 modeli (huggingface.co/oayk/zipformer-asr-turkish-v1, Apache 2.0), Saira yazi tipi.
 
 Sesli cevap icin Windows'ta Turkce ses gerekir: Ayarlar > Zaman ve dil > Konusma > Ses ekle > Turkce.
