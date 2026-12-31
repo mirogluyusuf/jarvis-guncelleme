@@ -1,20 +1,19 @@
 {
- "surum": "1.6",
+ "surum": "1.7",
  "notlar": [
-  "Artık normal konuş: Claude bağlıysa soruları cevaplar, “peki …” diye devam edersin, serbest sözleri komuta çevirir, internete kendi bakar",
-  "“Ekranda ne yazıyor”, “bu hatayı açıkla” dersen ekrana bakıp cevaplar",
-  "Göreve ad ver: “buna haftalık temizlik de”"
+  "Kullanım hakkı uyarısı: Claude hakkının yüzde 75’i, 90’ı ve 97’si gidince Jarvis haber verir",
+  "“Limitim ne kadar” diye sorabilirsin; sayfadan uyarı yüzdesini ve istersen durma sınırını ayarla"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15267840,
-   "sha256": "ab35e998697553aed59e8ca846f495b79f759d8c46149546f0bc4615a0c9b304"
+   "boy": 15314944,
+   "sha256": "dc95de585def2ca76bfd4bbc40c8afeeba8bb6f81198571db88b87a3e69dcd2c"
   },
   {
    "yol": "OKU.txt",
-   "boy": 10367,
-   "sha256": "0575be7235d72cfc5c5e1bdcd7f4bb095524091924b616723a7deefc18a09fb2"
+   "boy": 10693,
+   "sha256": "d69df6235a081d5685bda3fedbc52404c81325066bef7bd89bfde3d60b2e02ed"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

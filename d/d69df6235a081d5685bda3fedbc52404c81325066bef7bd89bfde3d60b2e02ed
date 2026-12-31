@@ -1,4 +1,4 @@
-JARVIS 1.5 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.7 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -27,6 +27,15 @@ BILGISAYAR BASINDA SESLE
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
   Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Sohbet (Claude'u baglayinca): kaliplari ezberlemene gerek yok, normal konus. "Jarvis, Istanbul'u kim fethetti", sonra
+  "peki kac yasindaydi": cevaptan sonra 8 saniye "Jarvis" demeden devam edebilirsin. Guncel seyleri Claude internetten
+  kendi bulur. "Su muzik programini ac" gibi serbest sozleri komuta cevirir. "Ekranda ne yaziyor", "bu hatayi acikla"
+  dersen ekrana bakip cevaplar. Hazir komutla olmayan bir is istersen sana sorup ekrani kullanarak yapar.
+  Hazir komutlar ("sesi kis", "Chrome ac") eskisi gibi aninda ve Claude'suz calisir.
+- Kullanim hakki: Jarvis senin Claude aboneligini kullanir. Hakkinin yuzde 75'i, 90'i ve 97'si gidince kendisi uyarir,
+  ne zaman yenilenecegini soyler. "Jarvis, limitim ne kadar" diye de sorabilirsin. Uyari yuzdesini ve istersen
+  "su yuzdeye gelince Claude'u kullanmayi birak" sinirini bilgisayar sayfasindan ayarlarsin.
+- Goreve ad vermek: gorev bitince "buna haftalik temizlik de"; sonra "Jarvis, haftalik temizlik yap".
 - Gorev (Claude'u baglayinca): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Claude ekrani Jarvis'in gozuyle
   gorur, fareyi ve klavyeyi Jarvis'in eliyle kullanir; bildigi komutlarin disindaki isleri de yapar.
   Baglamak icin: bilgisayar sayfasinda "Claude'u bagla" bolumu. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
@@ -106,7 +115,8 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
-- Claude bagliysa (ya da gorev modu aciksa), bir gorev surerken ekran goruntuleri Claude'a gider. Kapaliyken ekran goruntusu hicbir yere gitmez.
+- Claude bagliysa hazir komut olmayan sozlerin yazisi Claude'a gider (sesin gitmez). Ekran goruntusu yalnizca bir gorev
+  surerken ya da ekrandaki bir seyi sordugunda gider. Baglanti kapaliyken ikisi de hicbir yere gitmez.
 - Claude baglantisi yalnizca bu bilgisayarin icinden ve gizli bir jetonla calisir; telefondan ya da agdan kullanilamaz.
 - Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
