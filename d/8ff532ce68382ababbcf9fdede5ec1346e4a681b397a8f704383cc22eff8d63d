@@ -1,4 +1,4 @@
-JARVIS 1.7 - sesle ve telefondan bilgisayar kullanma
+JARVIS 2.1 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -27,6 +27,20 @@ BILGISAYAR BASINDA SESLE
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
   Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Video: "bu videodaki sessizlikleri kes", "son videonun altyazisini cikar" (.srt dosyasi), "bu video icin baslik ve
+  aciklama yaz", "bu videodan kapak icin kare sec". Aslina dokunmaz, yanina yeni dosya yazar. Video bilgisayardan cikmaz;
+  altyaziyi duzeltmek ve baslik yazmak icin yalnizca konusmanin yazisi Claude'a gider. ffmpeg gerekir.
+  "Bu videodaki tekrarlari kes": yeniden aldigin yerleri ve sessizlikleri birlikte keser, yalnizca son duzgun deneme kalir.
+  "Bu videodan shorts cikar": en iyi parcalari dikey, kelime kelime altyazili yapar. "Altyaziyi videoya gom": yaninda
+  ayni adli .srt varsa (elle duzeltmis olabilirsin) onu kullanir. "Bu videoyu yayina hazirla": hepsini birden yapar.
+- "Jarvis, kendini denetle": mikrofonu, kulagi, video aracini, Claude'u, telefonu bu bilgisayarda gercekten dener;
+  calismayani ve ne yapacagini soyler. Sayfadaki "Raporu kopyala" ile sonucu gonderebilirsin (icinde kisisel bilgi yoktur).
+- Dosya: "su PDF'i ozetle" (ardindan "peki son tarih ne zaman" diye sorabilirsin; belge Claude'a gider), "indirilenleri
+  duzenle" ve "duzenlemeyi geri al", "ayni dosyalari bul", "belgeleri yedekle" (USB'ye ya da ikinci diske).
+- Kendi kendine: "her cuma saat 18'de gereksiz dosyalari temizle", "20 dakika sonra bilgisayari kapat", "her gun saat
+  21'de ilaci hatirlat", "once sesi kis sonra masaustunu goster", "zamanlanmis islerim neler". Bilgisayar ve Jarvis acik olmali.
+- Bakim: "bilgisayar niye yavas", "acilista neler calisiyor", "acilistan Spotify'i kaldir", "programlari guncelle",
+  "virus taramasi yap" (Windows'un kendi korumasi). Degistirmeden once sorar.
 - Sohbet (Claude'u baglayinca): kaliplari ezberlemene gerek yok, normal konus. "Jarvis, Istanbul'u kim fethetti", sonra
   "peki kac yasindaydi": cevaptan sonra 8 saniye "Jarvis" demeden devam edebilirsin. Guncel seyleri Claude internetten
   kendi bulur. "Su muzik programini ac" gibi serbest sozleri komuta cevirir. "Ekranda ne yaziyor", "bu hatayi acikla"

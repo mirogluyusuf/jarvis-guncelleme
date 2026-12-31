@@ -1,22 +1,20 @@
 {
- "surum": "2.0",
+ "surum": "2.1",
  "notlar": [
-  "Video: sessizlikleri kes, altyazısını çıkar, başlık ve açıklama yaz, kapak için kare seç",
-  "Dosya: PDF özetle, indirilenleri düzenle, aynı dosyaları bul, belgeleri yedekle",
-  "Kendi kendine: her cuma temizlik yap, 20 dakika sonra bilgisayarı kapat, önce şunu sonra bunu yap",
-  "Bakım: bilgisayar niye yavaş, açılışta neler çalışıyor, programları güncelle, virüs taraması",
-  "Kulak daha sağlam: art arda komutları ve kısa “aç”ları kaçırmıyor"
+  "“Kendini denetle”: Jarvis bu bilgisayarda neyin çalışıp neyin çalışmadığını dener, ne yapacağını söyler",
+  "“Tekrarları kes”: yeniden aldığın yerleri bulup atar",
+  "“Shorts çıkar”, “altyazıyı videoya göm”, “bu videoyu yayına hazırla”"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15712768,
-   "sha256": "a85efa96dacd8ce5509cacc9b75416ae725967ccffcadcf3d27e986fc1d704e0"
+   "boy": 15895040,
+   "sha256": "03ff93ccdf44b712a504f6801da289f36e6ae95fb9fc378e0c0634d75a232a91"
   },
   {
    "yol": "OKU.txt",
-   "boy": 11713,
-   "sha256": "584bff4c2ccd062146c3b9231de2fd27a270292971d82169513567ce5b781126"
+   "boy": 12316,
+   "sha256": "8ff532ce68382ababbcf9fdede5ec1346e4a681b397a8f704383cc22eff8d63d"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
