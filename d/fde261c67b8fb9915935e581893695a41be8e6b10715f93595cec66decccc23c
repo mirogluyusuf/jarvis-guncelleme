@@ -1,0 +1,149 @@
+JARVIS 2.1 - sesle ve telefondan bilgisayar kullanma
+
+KURULUM (bir kez)
+1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
+2. Windows "Bilinmeyen yayimci" derse: Ek bilgi > Yine de calistir. (Program imzali degil.)
+3. Guvenlik duvari sorarsa yalnizca "Ozel aglar" kutusunu isaretle, izin ver.
+4. Acilan sayfadaki kareyi telefonun kamerasiyla okut, Baglan'a bas. Telefon ayni Wi-Fi'da olmali.
+5. Video kesmek icin PowerShell'e yaz:  winget install Gyan.FFmpeg   Bitince Jarvis'i kapatip ac.
+
+BILGISAYAR BASINDA SESLE
+1. Acilan sayfada "Dinleme penceresini ac", sonra "Dinlemeyi baslat".
+2. Ilk seferde "Sesime alis"a bas, dort kez "Jarvis" de.
+3. "Jarvis, Chrome'u ac" / "Jarvis, sesi kis" / "Jarvis, YouTube'da ... ara" / "Jarvis, yaz ..."
+   Bir komuttan sonra 6 saniye boyunca "Jarvis" demeden devam edebilirsin.
+- Art arda: "Jarvis, Chrome'u ac ve YouTube'da ... ara"    Tekrar: "uc kere geri al", "bir daha"
+- Kurgu modu: "Jarvis, kurgu modunu ac". Premiere ya da CapCut ondeyken "Jarvis" demeden:
+  "kes", "oncesini sil", "sonrasini sil", "parcayi sil", "geri sar", "ileri sar", "basa sar", "sona sar",
+  "isaret koy", "oynat", "durdur", "geri al", "bir daha", "kaydet". Bitince "kurgu modunu kapat".
+  Programin kendi kisayollarini degistirdiysen bazilari tutmaz.
+- Istedigin yere tiklamak (Premiere, CapCut dahil): "Jarvis, kareleri goster", sonra kareleri art arda soyle: "bes iki yedi tikla".
+  "bir geri" bir adim doner. Suruklemek: yeri sec, "buradan tut" de, yeni yeri sec, "buraya birak" de.
+- Dugmeye ad vermek: fareyi ustune getir, "Jarvis, buraya renk dugmesi de" de. Sonra: "Jarvis, renk dugmesine tikla".
+- Is ogretmek: "Jarvis, beni izle" de, isi yap, "Jarvis, izlemeyi bitir" de, "Jarvis, buna ... de" diye adini koy.
+  Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
+  Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
+  Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+- Adini soylemeden: sag Ctrl tusuna basili tut, konus, birak. Gurultulu odada en saglam yol budur.
+- Sarki: "Tarkan sarkisi ac", "Sezen Aksu cal", "muzik ac": YouTube'da bulur ve acar.
+- Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
+  son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
+  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Video: "bu videodaki sessizlikleri kes", "son videonun altyazisini cikar" (.srt dosyasi), "bu video icin baslik ve
+  aciklama yaz", "bu videodan kapak icin kare sec". Aslina dokunmaz, yanina yeni dosya yazar. Video bilgisayardan cikmaz;
+  altyaziyi duzeltmek ve baslik yazmak icin yalnizca konusmanin yazisi Claude'a gider. ffmpeg gerekir.
+  "Bu videodaki tekrarlari kes": yeniden aldigin yerleri ve sessizlikleri birlikte keser, yalnizca son duzgun deneme kalir.
+  "Bu videodan shorts cikar": en iyi parcalari dikey, kelime kelime altyazili yapar. "Altyaziyi videoya gom": yaninda
+  ayni adli .srt varsa (elle duzeltmis olabilirsin) onu kullanir. "Bu videoyu yayina hazirla": hepsini birden yapar.
+- Jarvis'in kendi sesi: "sesini indir" de ya da sayfadan indir (145 MB, bir kez). Bilgisayarin icinde calisir, yazilarin
+  internete gitmez. On ses var, sayfadan dinleyip secersin. Konusurken "Jarvis sus" dersen ya da Esc'e basarsan susar.
+  (Ses: Supertonic 3, Supertone; kullanim kosullari kulak/ses/LISANS.txt icinde: baskasini taklit etmek, kandirmak ve
+  zarar vermek icin kullanilamaz.)
+- "Jarvis, kendini denetle": mikrofonu, kulagi, video aracini, Claude'u, telefonu bu bilgisayarda gercekten dener;
+  calismayani ve ne yapacagini soyler. Sayfadaki "Raporu kopyala" ile sonucu gonderebilirsin (icinde kisisel bilgi yoktur).
+- Dosya: "su PDF'i ozetle" (ardindan "peki son tarih ne zaman" diye sorabilirsin; belge Claude'a gider), "indirilenleri
+  duzenle" ve "duzenlemeyi geri al", "ayni dosyalari bul", "belgeleri yedekle" (USB'ye ya da ikinci diske).
+- Kendi kendine: "her cuma saat 18'de gereksiz dosyalari temizle", "20 dakika sonra bilgisayari kapat", "her gun saat
+  21'de ilaci hatirlat", "once sesi kis sonra masaustunu goster", "zamanlanmis islerim neler". Bilgisayar ve Jarvis acik olmali.
+- Bakim: "bilgisayar niye yavas", "acilista neler calisiyor", "acilistan Spotify'i kaldir", "programlari guncelle",
+  "virus taramasi yap" (Windows'un kendi korumasi). Degistirmeden once sorar.
+- Sohbet (Claude'u baglayinca): kaliplari ezberlemene gerek yok, normal konus. "Jarvis, Istanbul'u kim fethetti", sonra
+  "peki kac yasindaydi": cevaptan sonra 8 saniye "Jarvis" demeden devam edebilirsin. Guncel seyleri Claude internetten
+  kendi bulur. "Su muzik programini ac" gibi serbest sozleri komuta cevirir. "Ekranda ne yaziyor", "bu hatayi acikla"
+  dersen ekrana bakip cevaplar. Hazir komutla olmayan bir is istersen sana sorup ekrani kullanarak yapar.
+  Hazir komutlar ("sesi kis", "Chrome ac") eskisi gibi aninda ve Claude'suz calisir.
+- Kullanim hakki: Jarvis senin Claude aboneligini kullanir. Hakkinin yuzde 75'i, 90'i ve 97'si gidince kendisi uyarir,
+  ne zaman yenilenecegini soyler. "Jarvis, limitim ne kadar" diye de sorabilirsin. Uyari yuzdesini ve istersen
+  "su yuzdeye gelince Claude'u kullanmayi birak" sinirini bilgisayar sayfasindan ayarlarsin.
+- Goreve ad vermek: gorev bitince "buna haftalik temizlik de"; sonra "Jarvis, haftalik temizlik yap".
+- Gorev (Claude'u baglayinca): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Claude ekrani Jarvis'in gozuyle
+  gorur, fareyi ve klavyeyi Jarvis'in eliyle kullanir; bildigi komutlarin disindaki isleri de yapar.
+  Baglamak icin: bilgisayar sayfasinda "Claude'u bagla" bolumu. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
+  hesabinla (aboneliginle) calisir. Bilgisayarda Claude Code kurulu ve hesabina giris yapilmis olmali; sayfadaki
+  dugmeler ikisini de yapar. Jarvis hesabinin giris bilgilerine dokunmaz, yalnizca Claude Code'u calistirir.
+  Gorev surerken ekran goruntulerin Claude'a (Anthropic'e) gider.
+  Her adimi ekranda yazar. Esc'e basmak, fareyi oynatmak ya da "gorevi durdur" demek durdurur.
+  Silme, gonderme, satin alma, kurma, giris yapma gibi islerden once sorar: "evet yap" / "hayir" (ya da F9 / F10).
+  Claude hata yapabilir; gozunun onunde calistir, sifre ve banka sayfalari acikken gorev verme.
+  Istersen "Claude uygulamasina ekle" dugmesiyle bilgisayardaki Claude uygulamasinda yazarak da kullanirsin.
+  (Eski yol da duruyor: API anahtariyla, kullandikca odemeli. Gunluk harcama siniri vardir.)
+- Program kurmak: "Jarvis, VLC kur". Once hangi paketi kuracagini sorar, "evet yap" deyince Windows'un kendi araciyla (winget) kurar.
+  Windows izin penceresi acarsa bilgisayarda Evet'e basman gerekir. Steam oyunlarinda Steam'in kurulum penceresini acar.
+  Ingilizce program adlarini sesle anlamasi zor olabilir, telefondan yazmak daha saglam.
+- Bitince: "Jarvis, is bitince bilgisayari kapat" (ya da uyut, haber ver). Disa aktarma, indirme, kurulum surerken bekler;
+  bilgisayar 3 dakika bos kalinca bitti sayar. "beklemeyi birak" vazgecirir. "VLC kur ve bitince kapat" da olur.
+- YouTube: "Jarvis, YouTube'dan Baris Manco ac" dogrudan videoyu acar. "siradaki videoyu ac" bir sonrakine gecer.
+- Internetten cevap: "... kimdir", "... ne kadar", "... ne zaman", "... arastir". Jarvis arar, birkac siteyi kendisi okur,
+  cevabi ve hangi sitelerden okudugunu soyler. "kaynaklari goster" siteleri listeler. Bulamazsa aramayi tarayicida acar.
+  "hava nasil", "Adana'da hava nasil", "dolar kac", "on bes carpi on iki".
+- Dosya silmek: klasorde dosyayi sec, "Jarvis, bunu sil" de. Once sorar, "evet yap" deyince Geri Donusum Kutusu'na atar.
+  "sildigimi geri getir" geri koyar. "son videoyu sil" gibi adla da olur. Windows ve program klasorlerine dokunmaz.
+- Temizlik: "Jarvis, gereksiz dosyalari temizle". Gecici dosyalari, tarayici ve Premiere/CapCut onbellegini bulur,
+  ne kadar yer acilacagini soyler, onaylarsan siler. Senin dosyalarina dokunmaz. "cop kutusunu bosalt" ayri sorulur.
+  "en buyuk dosyalari goster" yer kaplayanlari listeler.
+- Dosya isleri: secip "bunu masaustune tasi", "bunu belgelere kopyala", "bunun adini ... yap", "bunu zip yap", "yeni klasor ac".
+- Ayarlar: "sesi yuzde elli yap", "parlakligi kis", "karanlik modu ac", "wifi ayarlarini ac", "ekrani kapat",
+  "butun pencereleri kapat", "bunu zorla kapat", "gorev yoneticisini ac".
+- Siteler: "hurriyet nokta com nokta tr ac", "haritada Kiz Kulesi goster", "Trendyol'da kulaklik ara".
+- Dikte: "Jarvis, yazmaya basla" de, konustugunu imlecin oldugu yere yazar. Sayilari rakama cevirir, cumle basini buyutur.
+  "nokta", "virgul", "soru isareti", "yeni satir", "tirnak ac", "bunu sil", "mesaji gonder". Bitince "yazmayi bitir".
+- Secili yazi: "Jarvis, bunu oku" (Esc susturur), "bunu ara", "bunu not al"
+- Tiklamak: "Jarvis, numaralari goster", sonra "uc numara". Dugme adiyla: "Kaydet'e tikla"
+- Pencere: "Chrome'u sola al", "Premiere'i saga al"
+- Bilgi: "saat kac", "bugun gunlerden ne", "sarj kac", "gunaydin"
+- Hatirlatma: "on dakika sonra cayi hatirlat", "saat sekizde ilaci hatirlat"
+- Not: "not al ...", "notlarimi oku", "notlarimi ac" (Belgeler > Jarvis notlari.txt)
+- Dosya: "son videoyu ac", "indirilenleri ac"
+- Ses bilgisayarin icinde yaziya cevrilir, internete cikmaz, kaydedilmez.
+- Video seslendirirken "Jarvis, dinlemeyi birak" de.
+
+TELEFONDAN KULLANIM
+- Cekirdege dokun ve konus, ya da klavye simgesine basip yaz.
+- "Son videoyu telefona at"
+- "Tatil videosunu 10. saniyeden 45. saniyeye kadar kes"
+- "Son videonun ilk 5 saniyesini cikar"
+- "Chrome'u ac"
+- "Son videoyu dikey yap" / "kucult" / "sesini ayir"
+- "Ekrani goster"
+- "Sesi kis", "muzigi durdur", "sonraki sarki"
+- "Bilgisayari kilitle", "bilgisayari kapat" (kapatmadan once sorar: "evet yap" ya da "hayir" de)
+- Alttaki yukari ok: telefondan bilgisayara dosya atar. Indirilenler > Telefondan klasorune gelir.
+- "VLC kur", "is bitince bilgisayari kapat", "OBS kur ve bitince kapat" telefondan da calisir. Onay dugmesi cikar, is surerken Vazgec'e basabilirsin.
+- Kapali bilgisayari telefondan acmak: bilgisayar tamamen kapaliyken Jarvis de kapalidir. Kapatmak yerine "uyut" de,
+  telefona ucretsiz bir "Wake on LAN" uygulamasi kur, bilgisayar sayfasindaki ag karti adresini (MAC) gir.
+- Windows acilinca kendiliginden baslasin istersen bilgisayar sayfasindaki kutuyu isaretle.
+
+HIZ
+- Ilk acilista Jarvis bilgisayarini olcer: NVIDIA, Intel, AMD ekran karti ya da islemci, hangisi hizliysa onu secer.
+- Mumkunse kesimde goruntuyu hic islemez, dogrudan kopyalar: cok hizlidir ve kalite dusmez.
+- "Aninda kes": basi en yakin uygun kareye kaydirir, birkac saniye oynayabilir.
+
+BILGISAYAR SAYFASINDAN ACILANLAR (http://localhost:8765/pc)
+- Rutinler: "kurguya basla" deyince birkac isi birden yapar.
+- Yapay zeka beyni: istege bagli ve ucretli. Kapali gelir.
+- Evin disindan baglanma: Tailscale ile.
+
+GUNCELLEME
+Yeni surum cikinca Jarvis haber verir. "Jarvis, guncelle" de ya da bilgisayar sayfasindaki Guncelle dugmesine bas.
+Sen onaylamadan hicbir sey indirmez. Yeni surum acilmazsa eskisine kendisi doner.
+
+ESKI SURUMDEN GECIS
+Yeni Jarvis.exe'yi ac. Eskisini kendisi kapatir, ayarlarin ve telefonun aynen kalir. Eski klasoru silebilirsin.
+
+GUVENLIK
+- Yalnizca eslestirdigin telefon komut verebilir.
+- Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
+- Telefondan program dosyasi (exe, bat gibi) kabul etmez.
+- Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Claude bagliysa hazir komut olmayan sozlerin yazisi Claude'a gider (sesin gitmez). Ekran goruntusu yalnizca bir gorev
+  surerken ya da ekrandaki bir seyi sordugunda gider. Baglanti kapaliyken ikisi de hicbir yere gitmez.
+- Claude baglantisi yalnizca bu bilgisayarin icinden ve gizli bir jetonla calisir; telefondan ya da agdan kullanilamaz.
+- Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
+- Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
+  (Chrome'da Google, iPhone'da Apple).
+- Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
+
+Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), sherpa-onnx (github.com/k2-fsa/sherpa-onnx, Apache 2.0),
+ONNX Runtime (Microsoft, MIT), zipformer-asr-turkish-v1 ve v2 modelleri (huggingface.co/oayk, Apache 2.0), Saira yazi tipi.
+
+Sesli cevap icin Windows'ta Turkce ses gerekir: Ayarlar > Zaman ve dil > Konusma > Ses ekle > Turkce.
