@@ -1,19 +1,22 @@
 {
- "surum": "1.7",
+ "surum": "2.0",
  "notlar": [
-  "Kullanım hakkı uyarısı: Claude hakkının yüzde 75’i, 90’ı ve 97’si gidince Jarvis haber verir",
-  "“Limitim ne kadar” diye sorabilirsin; sayfadan uyarı yüzdesini ve istersen durma sınırını ayarla"
+  "Video: sessizlikleri kes, altyazısını çıkar, başlık ve açıklama yaz, kapak için kare seç",
+  "Dosya: PDF özetle, indirilenleri düzenle, aynı dosyaları bul, belgeleri yedekle",
+  "Kendi kendine: her cuma temizlik yap, 20 dakika sonra bilgisayarı kapat, önce şunu sonra bunu yap",
+  "Bakım: bilgisayar niye yavaş, açılışta neler çalışıyor, programları güncelle, virüs taraması",
+  "Kulak daha sağlam: art arda komutları ve kısa “aç”ları kaçırmıyor"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15314944,
-   "sha256": "dc95de585def2ca76bfd4bbc40c8afeeba8bb6f81198571db88b87a3e69dcd2c"
+   "boy": 15712768,
+   "sha256": "a85efa96dacd8ce5509cacc9b75416ae725967ccffcadcf3d27e986fc1d704e0"
   },
   {
    "yol": "OKU.txt",
-   "boy": 10693,
-   "sha256": "d69df6235a081d5685bda3fedbc52404c81325066bef7bd89bfde3d60b2e02ed"
+   "boy": 11713,
+   "sha256": "584bff4c2ccd062146c3b9231de2fd27a270292971d82169513567ce5b781126"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
