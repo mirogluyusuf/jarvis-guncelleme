@@ -1,5 +1,5 @@
 {
- "surum": "2.1",
+ "surum": "2.1.1",
  "notlar": [
   "“Kendini denetle”: Jarvis bu bilgisayarda neyin çalışıp neyin çalışmadığını dener, ne yapacağını söyler",
   "“Tekrarları kes”: yeniden aldığın yerleri bulup atar",
@@ -9,7 +9,7 @@
   {
    "yol": "Jarvis.exe",
    "boy": 15895040,
-   "sha256": "03ff93ccdf44b712a504f6801da289f36e6ae95fb9fc378e0c0634d75a232a91"
+   "sha256": "31fc0f8496aed0198eb3631fd2b155b832580fcd13c506365bcd3c98d0a28b4e"
   },
   {
    "yol": "OKU.txt",
