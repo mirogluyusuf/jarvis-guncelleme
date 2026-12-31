@@ -1,4 +1,4 @@
-JARVIS 1.3 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.5 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -27,6 +27,17 @@ BILGISAYAR BASINDA SESLE
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
   Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Gorev (Claude'u baglayinca): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Claude ekrani Jarvis'in gozuyle
+  gorur, fareyi ve klavyeyi Jarvis'in eliyle kullanir; bildigi komutlarin disindaki isleri de yapar.
+  Baglamak icin: bilgisayar sayfasinda "Claude'u bagla" bolumu. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
+  hesabinla (aboneliginle) calisir. Bilgisayarda Claude Code kurulu ve hesabina giris yapilmis olmali; sayfadaki
+  dugmeler ikisini de yapar. Jarvis hesabinin giris bilgilerine dokunmaz, yalnizca Claude Code'u calistirir.
+  Gorev surerken ekran goruntulerin Claude'a (Anthropic'e) gider.
+  Her adimi ekranda yazar. Esc'e basmak, fareyi oynatmak ya da "gorevi durdur" demek durdurur.
+  Silme, gonderme, satin alma, kurma, giris yapma gibi islerden once sorar: "evet yap" / "hayir" (ya da F9 / F10).
+  Claude hata yapabilir; gozunun onunde calistir, sifre ve banka sayfalari acikken gorev verme.
+  Istersen "Claude uygulamasina ekle" dugmesiyle bilgisayardaki Claude uygulamasinda yazarak da kullanirsin.
+  (Eski yol da duruyor: API anahtariyla, kullandikca odemeli. Gunluk harcama siniri vardir.)
 - Program kurmak: "Jarvis, VLC kur". Once hangi paketi kuracagini sorar, "evet yap" deyince Windows'un kendi araciyla (winget) kurar.
   Windows izin penceresi acarsa bilgisayarda Evet'e basman gerekir. Steam oyunlarinda Steam'in kurulum penceresini acar.
   Ingilizce program adlarini sesle anlamasi zor olabilir, telefondan yazmak daha saglam.
@@ -95,6 +106,8 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Claude bagliysa (ya da gorev modu aciksa), bir gorev surerken ekran goruntuleri Claude'a gider. Kapaliyken ekran goruntusu hicbir yere gitmez.
+- Claude baglantisi yalnizca bu bilgisayarin icinden ve gizli bir jetonla calisir; telefondan ya da agdan kullanilamaz.
 - Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
   (Chrome'da Google, iPhone'da Apple).

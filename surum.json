@@ -1,19 +1,19 @@
 {
- "surum": "1.4",
+ "surum": "1.5",
  "notlar": [
-  "Görev modu: “Jarvis, görev …” de, yapay zekâ ekranı görüp bilgisayarı kendi kullansın (ücretli, kapalı gelir)",
-  "Her adım ekranda yazar; Esc ya da fareyi oynatmak durdurur; silme, gönderme, satın almadan önce sorar"
+  "Claude’u bağla: ayrı anahtar olmadan, kendi Claude hesabınla. “Jarvis, görev …” deyince Claude ekranı görüp bilgisayarı kullanır",
+  "Bilgisayar sayfasında “Claude’u bağla” bölümünden açılır; Esc durdurur, önemli işlerden önce sorar"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15062528,
-   "sha256": "5344ec34dc85734ef983719719477f6b6439ec2e76f55b00f6e2ec012e25224a"
+   "boy": 15219712,
+   "sha256": "351a633ef8e0d6831128c51544a83fa69792a5a576e5bb79e53bdec47f32594d"
   },
   {
    "yol": "OKU.txt",
-   "boy": 9085,
-   "sha256": "3ab1035605590d7f1e92bc2a8d55d8f20757fb0a9ce16203d3f1d8d3b9ae9f97"
+   "boy": 9632,
+   "sha256": "627b28eb6af99f6bb9e48540ae68f91aaac7d9a32924277af659a067ac4d34e9"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
