@@ -1,20 +1,20 @@
 {
- "surum": "2.1.1",
+ "surum": "2.2",
  "notlar": [
-  "“Kendini denetle”: Jarvis bu bilgisayarda neyin çalışıp neyin çalışmadığını dener, ne yapacağını söyler",
-  "“Tekrarları kes”: yeniden aldığın yerleri bulup atar",
-  "“Shorts çıkar”, “altyazıyı videoya göm”, “bu videoyu yayına hazırla”"
+  "Jarvis’in kendi doğal sesi: “sesini indir” de (145 MB, bir kez)",
+  "Konuşurken “Jarvis sus” deyince susar",
+  "Uzun videolarda tekrar kesme ve Shorts hızlandı; Shorts’ta tekrarlar da atılır"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15895040,
-   "sha256": "31fc0f8496aed0198eb3631fd2b155b832580fcd13c506365bcd3c98d0a28b4e"
+   "boy": 15992832,
+   "sha256": "04264c3a81f35bec92fc87b2c88fdb40d705edf3599e2bb125de689245a93eef"
   },
   {
    "yol": "OKU.txt",
-   "boy": 12316,
-   "sha256": "8ff532ce68382ababbcf9fdede5ec1346e4a681b397a8f704383cc22eff8d63d"
+   "boy": 12713,
+   "sha256": "fdd7226587bca4b52031202f151201ae12e87711fe9cfafd0a92a54a53d3f073"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
@@ -136,5 +136,49 @@
    "boy": 1311,
    "sha256": "876fef2ab58a0aedc814fb7032fd6a1d3ec3b58825dfcba0657f542d2423b5e2"
   }
- ]
+ ],
+ "ekler": {
+  "ses": [
+   {
+    "yol": "kulak/ses/LISANS.txt",
+    "boy": 15007,
+    "sha256": "0d944a9110fed9a9602d60e0423a272903e7bd21ab060490774efc77c2275e9f"
+   },
+   {
+    "yol": "kulak/ses/duration_predictor.int8.onnx",
+    "boy": 3700147,
+    "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+   },
+   {
+    "yol": "kulak/ses/text_encoder.int8.onnx",
+    "boy": 36416150,
+    "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+   },
+   {
+    "yol": "kulak/ses/tts.json",
+    "boy": 8253,
+    "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09"
+   },
+   {
+    "yol": "kulak/ses/unicode_indexer.bin",
+    "boy": 262144,
+    "sha256": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30"
+   },
+   {
+    "yol": "kulak/ses/vector_estimator.int8.onnx",
+    "boy": 78400833,
+    "sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd"
+   },
+   {
+    "yol": "kulak/ses/vocoder.int8.onnx",
+    "boy": 25991073,
+    "sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152"
+   },
+   {
+    "yol": "kulak/ses/voice.bin",
+    "boy": 517168,
+    "sha256": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+   }
+  ]
+ }
 }
