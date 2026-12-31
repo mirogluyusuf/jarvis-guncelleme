@@ -1,20 +1,19 @@
 {
- "surum": "1.3",
+ "surum": "1.4",
  "notlar": [
-  "“VLC kur”: program kurar, önce sorar",
-  "“İş bitince bilgisayarı kapat”: dışa aktarma ya da indirme bitince kapatır, uyutur, haber verir",
-  "Brifingde haberler gitti; yerine son dosyaların ve notların geldi"
+  "Görev modu: “Jarvis, görev …” de, yapay zekâ ekranı görüp bilgisayarı kendi kullansın (ücretli, kapalı gelir)",
+  "Her adım ekranda yazar; Esc ya da fareyi oynatmak durdurur; silme, gönderme, satın almadan önce sorar"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 14664192,
-   "sha256": "91cf5c1635a86e2b51838a51920179999be1f1ba66238d84804543f3daa12e00"
+   "boy": 15062528,
+   "sha256": "5344ec34dc85734ef983719719477f6b6439ec2e76f55b00f6e2ec012e25224a"
   },
   {
    "yol": "OKU.txt",
-   "boy": 8218,
-   "sha256": "45aa484096f8971fada37db5d44c9aee6af236b6104ee67ed5ccbdf1484c5e5b"
+   "boy": 9085,
+   "sha256": "3ab1035605590d7f1e92bc2a8d55d8f20757fb0a9ce16203d3f1d8d3b9ae9f97"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

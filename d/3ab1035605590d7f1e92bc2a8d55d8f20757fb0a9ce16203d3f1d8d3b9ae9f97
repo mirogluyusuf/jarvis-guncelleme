@@ -1,4 +1,4 @@
-JARVIS 1.2 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.4 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -25,8 +25,20 @@ BILGISAYAR BASINDA SESLE
   Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
   Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
-  kanalinin son videolari ve birkac kaynaktan derlenen haber basliklari sesli anlatilir. Esc kapatir.
-  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz.
+  son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
+  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Gorev modu (istege bagli, ucretli): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Yapay zeka ekrani gorur,
+  fareyi ve klavyeyi kendi kullanir, bildigi komutlarin disindaki isleri de yapar. Bilgisayar sayfasinda "Yapay zeka beyni"
+  bolumunden kendi Claude API anahtarinla acilir. Gorev surerken ekran goruntulerin yapay zekaya (Anthropic'e) gider.
+  Her adimi ekranda yazar. Esc'e basmak, fareyi oynatmak ya da "gorevi durdur" demek durdurur.
+  Silme, gonderme, satin alma, kurma, giris yapma gibi islerden once sorar: "evet yap" / "hayir" (ya da F9 / F10).
+  Gunluk harcama siniri vardir (2 dolar, degistirilebilir). Yapay zeka hata yapabilir; gozunun onunde calistir,
+  sifre ve banka sayfalari acikken gorev verme.
+- Program kurmak: "Jarvis, VLC kur". Once hangi paketi kuracagini sorar, "evet yap" deyince Windows'un kendi araciyla (winget) kurar.
+  Windows izin penceresi acarsa bilgisayarda Evet'e basman gerekir. Steam oyunlarinda Steam'in kurulum penceresini acar.
+  Ingilizce program adlarini sesle anlamasi zor olabilir, telefondan yazmak daha saglam.
+- Bitince: "Jarvis, is bitince bilgisayari kapat" (ya da uyut, haber ver). Disa aktarma, indirme, kurulum surerken bekler;
+  bilgisayar 3 dakika bos kalinca bitti sayar. "beklemeyi birak" vazgecirir. "VLC kur ve bitince kapat" da olur.
 - YouTube: "Jarvis, YouTube'dan Baris Manco ac" dogrudan videoyu acar. "siradaki videoyu ac" bir sonrakine gecer.
 - Internetten cevap: "... kimdir", "... ne kadar", "... ne zaman", "... arastir". Jarvis arar, birkac siteyi kendisi okur,
   cevabi ve hangi sitelerden okudugunu soyler. "kaynaklari goster" siteleri listeler. Bulamazsa aramayi tarayicida acar.
@@ -63,6 +75,9 @@ TELEFONDAN KULLANIM
 - "Sesi kis", "muzigi durdur", "sonraki sarki"
 - "Bilgisayari kilitle", "bilgisayari kapat" (kapatmadan once sorar: "evet yap" ya da "hayir" de)
 - Alttaki yukari ok: telefondan bilgisayara dosya atar. Indirilenler > Telefondan klasorune gelir.
+- "VLC kur", "is bitince bilgisayari kapat", "OBS kur ve bitince kapat" telefondan da calisir. Onay dugmesi cikar, is surerken Vazgec'e basabilirsin.
+- Kapali bilgisayari telefondan acmak: bilgisayar tamamen kapaliyken Jarvis de kapalidir. Kapatmak yerine "uyut" de,
+  telefona ucretsiz bir "Wake on LAN" uygulamasi kur, bilgisayar sayfasindaki ag karti adresini (MAC) gir.
 - Windows acilinca kendiliginden baslasin istersen bilgisayar sayfasindaki kutuyu isaretle.
 
 HIZ
@@ -87,6 +102,7 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Gorev modu aciksa, bir gorev surerken ekran goruntuleri yapay zekaya gider. Kapaliyken ekran goruntusu hicbir yere gitmez.
 - Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
   (Chrome'da Google, iPhone'da Apple).
