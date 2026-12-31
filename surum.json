@@ -1,20 +1,20 @@
 {
- "surum": "1.1",
+ "surum": "1.2",
  "notlar": [
-  "Yeni kulak: cümleleri çok daha doğru anlıyor",
-  "Dikte: “yazmaya başla” de, konuştuğunu yazsın",
-  "Windows klasör adında ğ, ı, ş olunca sağır kalma hatası düzeldi"
+  "Brifing: “Jarvis, uyan” de, tam ekran panel açılsın, günü anlatsın",
+  "YouTube'dan doğrudan video açar, sorduğunu internette araştırıp cevaplar",
+  "Dosya siler (çöp kutusuna), taşır, gereksizleri temizler; ses, parlaklık, tema ayarlar"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 13443072,
-   "sha256": "15ab6be27bf0762c43f3a1d092a92c725f42c800fbd538bee4e8784bb0188076"
+   "boy": 14628352,
+   "sha256": "d273165f00959d86d84b9840491e376c3388ce451c9dbfd3d3073bbb83056389"
   },
   {
    "yol": "OKU.txt",
-   "boy": 5426,
-   "sha256": "ada73b78bc3a59d157647ce1096f6015a5c2d003ce4d96cad008792828df8adb"
+   "boy": 7220,
+   "sha256": "34be45d53fbe4fdbf33b21f3646bda856fa677609359f9f27634d319c8c47d08"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

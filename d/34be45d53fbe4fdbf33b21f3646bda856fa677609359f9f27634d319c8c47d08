@@ -1,4 +1,4 @@
-JARVIS 1.0 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.2 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -24,6 +24,24 @@ BILGISAYAR BASINDA SESLE
   Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
   Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
   Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+- Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
+  kanalinin son videolari ve birkac kaynaktan derlenen haber basliklari sesli anlatilir. Esc kapatir.
+  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz.
+- YouTube: "Jarvis, YouTube'dan Baris Manco ac" dogrudan videoyu acar. "siradaki videoyu ac" bir sonrakine gecer.
+- Internetten cevap: "... kimdir", "... ne kadar", "... ne zaman", "... arastir". Jarvis arar, birkac siteyi kendisi okur,
+  cevabi ve hangi sitelerden okudugunu soyler. "kaynaklari goster" siteleri listeler. Bulamazsa aramayi tarayicida acar.
+  "hava nasil", "Adana'da hava nasil", "dolar kac", "on bes carpi on iki".
+- Dosya silmek: klasorde dosyayi sec, "Jarvis, bunu sil" de. Once sorar, "evet yap" deyince Geri Donusum Kutusu'na atar.
+  "sildigimi geri getir" geri koyar. "son videoyu sil" gibi adla da olur. Windows ve program klasorlerine dokunmaz.
+- Temizlik: "Jarvis, gereksiz dosyalari temizle". Gecici dosyalari, tarayici ve Premiere/CapCut onbellegini bulur,
+  ne kadar yer acilacagini soyler, onaylarsan siler. Senin dosyalarina dokunmaz. "cop kutusunu bosalt" ayri sorulur.
+  "en buyuk dosyalari goster" yer kaplayanlari listeler.
+- Dosya isleri: secip "bunu masaustune tasi", "bunu belgelere kopyala", "bunun adini ... yap", "bunu zip yap", "yeni klasor ac".
+- Ayarlar: "sesi yuzde elli yap", "parlakligi kis", "karanlik modu ac", "wifi ayarlarini ac", "ekrani kapat",
+  "butun pencereleri kapat", "bunu zorla kapat", "gorev yoneticisini ac".
+- Siteler: "hurriyet nokta com nokta tr ac", "haritada Kiz Kulesi goster", "Trendyol'da kulaklik ara".
+- Dikte: "Jarvis, yazmaya basla" de, konustugunu imlecin oldugu yere yazar. Sayilari rakama cevirir, cumle basini buyutur.
+  "nokta", "virgul", "soru isareti", "yeni satir", "tirnak ac", "bunu sil", "mesaji gonder". Bitince "yazmayi bitir".
 - Secili yazi: "Jarvis, bunu oku" (Esc susturur), "bunu ara", "bunu not al"
 - Tiklamak: "Jarvis, numaralari goster", sonra "uc numara". Dugme adiyla: "Kaydet'e tikla"
 - Pencere: "Chrome'u sola al", "Premiere'i saga al"
@@ -69,10 +87,12 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
   (Chrome'da Google, iPhone'da Apple).
 - Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
 
-Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), Saira yazi tipi.
+Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), sherpa-onnx (github.com/k2-fsa/sherpa-onnx, Apache 2.0),
+ONNX Runtime (Microsoft, MIT), zipformer-asr-turkish-v1 modeli (huggingface.co/oayk/zipformer-asr-turkish-v1, Apache 2.0), Saira yazi tipi.
 
 Sesli cevap icin Windows'ta Turkce ses gerekir: Ayarlar > Zaman ve dil > Konusma > Ses ekle > Turkce.
