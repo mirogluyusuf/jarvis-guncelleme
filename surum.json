@@ -1,20 +1,20 @@
 {
- "surum": "0.9",
+ "surum": "1.0",
  "notlar": [
-  "Kurgu modu: Premiere ve CapCut'ta Jarvis demeden kes, sar, sil",
-  "Seçtiğin yazıyı okur, arar, not alır",
-  "Tek dosyayla kurulum"
+  "Kareleri göster: Premiere ve CapCut dahil her yere sesle tıkla, sürükle",
+  "Buraya … de: düğmelere kendi adını ver",
+  "Beni izle: bir işi bir kez göster, adını söyleyince yapsın"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 13296128,
-   "sha256": "e99e4f40f2ee0d810becb629c239caa799fcd9aa70c7a5d1cf7742bc4b578f6a"
+   "boy": 13386752,
+   "sha256": "d8c8290b912a8219e367b55de52a2e1758fad293069160661fed4d324b37756e"
   },
   {
    "yol": "OKU.txt",
-   "boy": 4237,
-   "sha256": "1361bfd4839d7fa8d61037d04c81481742e4f0fb48194aa4933de763c3240f7b"
+   "boy": 5002,
+   "sha256": "bed4c74e3c763c4e47e17a3fa2f0b236582920588d62b27ca72b20321aac5529"
   },
   {
    "yol": "kulak/libgcc_s_seh-1.dll",
