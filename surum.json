@@ -1,20 +1,20 @@
 {
- "surum": "1.2",
+ "surum": "1.3",
  "notlar": [
-  "Brifing: “Jarvis, uyan” de, tam ekran panel açılsın, günü anlatsın",
-  "YouTube'dan doğrudan video açar, sorduğunu internette araştırıp cevaplar",
-  "Dosya siler (çöp kutusuna), taşır, gereksizleri temizler; ses, parlaklık, tema ayarlar"
+  "“VLC kur”: program kurar, önce sorar",
+  "“İş bitince bilgisayarı kapat”: dışa aktarma ya da indirme bitince kapatır, uyutur, haber verir",
+  "Brifingde haberler gitti; yerine son dosyaların ve notların geldi"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 14628352,
-   "sha256": "d273165f00959d86d84b9840491e376c3388ce451c9dbfd3d3073bbb83056389"
+   "boy": 14664192,
+   "sha256": "91cf5c1635a86e2b51838a51920179999be1f1ba66238d84804543f3daa12e00"
   },
   {
    "yol": "OKU.txt",
-   "boy": 7220,
-   "sha256": "34be45d53fbe4fdbf33b21f3646bda856fa677609359f9f27634d319c8c47d08"
+   "boy": 8218,
+   "sha256": "45aa484096f8971fada37db5d44c9aee6af236b6104ee67ed5ccbdf1484c5e5b"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

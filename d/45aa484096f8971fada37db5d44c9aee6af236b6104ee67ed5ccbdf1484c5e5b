@@ -1,4 +1,4 @@
-JARVIS 1.1 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.3 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -24,6 +24,27 @@ BILGISAYAR BASINDA SESLE
   Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
   Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
   Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+- Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
+  son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
+  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+- Program kurmak: "Jarvis, VLC kur". Once hangi paketi kuracagini sorar, "evet yap" deyince Windows'un kendi araciyla (winget) kurar.
+  Windows izin penceresi acarsa bilgisayarda Evet'e basman gerekir. Steam oyunlarinda Steam'in kurulum penceresini acar.
+  Ingilizce program adlarini sesle anlamasi zor olabilir, telefondan yazmak daha saglam.
+- Bitince: "Jarvis, is bitince bilgisayari kapat" (ya da uyut, haber ver). Disa aktarma, indirme, kurulum surerken bekler;
+  bilgisayar 3 dakika bos kalinca bitti sayar. "beklemeyi birak" vazgecirir. "VLC kur ve bitince kapat" da olur.
+- YouTube: "Jarvis, YouTube'dan Baris Manco ac" dogrudan videoyu acar. "siradaki videoyu ac" bir sonrakine gecer.
+- Internetten cevap: "... kimdir", "... ne kadar", "... ne zaman", "... arastir". Jarvis arar, birkac siteyi kendisi okur,
+  cevabi ve hangi sitelerden okudugunu soyler. "kaynaklari goster" siteleri listeler. Bulamazsa aramayi tarayicida acar.
+  "hava nasil", "Adana'da hava nasil", "dolar kac", "on bes carpi on iki".
+- Dosya silmek: klasorde dosyayi sec, "Jarvis, bunu sil" de. Once sorar, "evet yap" deyince Geri Donusum Kutusu'na atar.
+  "sildigimi geri getir" geri koyar. "son videoyu sil" gibi adla da olur. Windows ve program klasorlerine dokunmaz.
+- Temizlik: "Jarvis, gereksiz dosyalari temizle". Gecici dosyalari, tarayici ve Premiere/CapCut onbellegini bulur,
+  ne kadar yer acilacagini soyler, onaylarsan siler. Senin dosyalarina dokunmaz. "cop kutusunu bosalt" ayri sorulur.
+  "en buyuk dosyalari goster" yer kaplayanlari listeler.
+- Dosya isleri: secip "bunu masaustune tasi", "bunu belgelere kopyala", "bunun adini ... yap", "bunu zip yap", "yeni klasor ac".
+- Ayarlar: "sesi yuzde elli yap", "parlakligi kis", "karanlik modu ac", "wifi ayarlarini ac", "ekrani kapat",
+  "butun pencereleri kapat", "bunu zorla kapat", "gorev yoneticisini ac".
+- Siteler: "hurriyet nokta com nokta tr ac", "haritada Kiz Kulesi goster", "Trendyol'da kulaklik ara".
 - Dikte: "Jarvis, yazmaya basla" de, konustugunu imlecin oldugu yere yazar. Sayilari rakama cevirir, cumle basini buyutur.
   "nokta", "virgul", "soru isareti", "yeni satir", "tirnak ac", "bunu sil", "mesaji gonder". Bitince "yazmayi bitir".
 - Secili yazi: "Jarvis, bunu oku" (Esc susturur), "bunu ara", "bunu not al"
@@ -47,6 +68,9 @@ TELEFONDAN KULLANIM
 - "Sesi kis", "muzigi durdur", "sonraki sarki"
 - "Bilgisayari kilitle", "bilgisayari kapat" (kapatmadan once sorar: "evet yap" ya da "hayir" de)
 - Alttaki yukari ok: telefondan bilgisayara dosya atar. Indirilenler > Telefondan klasorune gelir.
+- "VLC kur", "is bitince bilgisayari kapat", "OBS kur ve bitince kapat" telefondan da calisir. Onay dugmesi cikar, is surerken Vazgec'e basabilirsin.
+- Kapali bilgisayari telefondan acmak: bilgisayar tamamen kapaliyken Jarvis de kapalidir. Kapatmak yerine "uyut" de,
+  telefona ucretsiz bir "Wake on LAN" uygulamasi kur, bilgisayar sayfasindaki ag karti adresini (MAC) gir.
 - Windows acilinca kendiliginden baslasin istersen bilgisayar sayfasindaki kutuyu isaretle.
 
 HIZ
@@ -71,6 +95,7 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
+- Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
   (Chrome'da Google, iPhone'da Apple).
 - Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
