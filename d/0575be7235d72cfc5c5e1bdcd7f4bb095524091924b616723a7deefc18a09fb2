@@ -1,4 +1,4 @@
-JARVIS 1.4 - sesle ve telefondan bilgisayar kullanma
+JARVIS 1.6 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -27,13 +27,23 @@ BILGISAYAR BASINDA SESLE
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
   Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
-- Gorev modu (istege bagli, ucretli): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Yapay zeka ekrani gorur,
-  fareyi ve klavyeyi kendi kullanir, bildigi komutlarin disindaki isleri de yapar. Bilgisayar sayfasinda "Yapay zeka beyni"
-  bolumunden kendi Claude API anahtarinla acilir. Gorev surerken ekran goruntulerin yapay zekaya (Anthropic'e) gider.
+- Sohbet (Claude'u baglayinca): kaliplari ezberlemene gerek yok, normal konus. "Jarvis, Istanbul'u kim fethetti", sonra
+  "peki kac yasindaydi": cevaptan sonra 8 saniye "Jarvis" demeden devam edebilirsin. Guncel seyleri Claude internetten
+  kendi bulur. "Su muzik programini ac" gibi serbest sozleri komuta cevirir. "Ekranda ne yaziyor", "bu hatayi acikla"
+  dersen ekrana bakip cevaplar. Hazir komutla olmayan bir is istersen sana sorup ekrani kullanarak yapar.
+  Hazir komutlar ("sesi kis", "Chrome ac") eskisi gibi aninda ve Claude'suz calisir.
+- Goreve ad vermek: gorev bitince "buna haftalik temizlik de"; sonra "Jarvis, haftalik temizlik yap".
+- Gorev (Claude'u baglayinca): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Claude ekrani Jarvis'in gozuyle
+  gorur, fareyi ve klavyeyi Jarvis'in eliyle kullanir; bildigi komutlarin disindaki isleri de yapar.
+  Baglamak icin: bilgisayar sayfasinda "Claude'u bagla" bolumu. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
+  hesabinla (aboneliginle) calisir. Bilgisayarda Claude Code kurulu ve hesabina giris yapilmis olmali; sayfadaki
+  dugmeler ikisini de yapar. Jarvis hesabinin giris bilgilerine dokunmaz, yalnizca Claude Code'u calistirir.
+  Gorev surerken ekran goruntulerin Claude'a (Anthropic'e) gider.
   Her adimi ekranda yazar. Esc'e basmak, fareyi oynatmak ya da "gorevi durdur" demek durdurur.
   Silme, gonderme, satin alma, kurma, giris yapma gibi islerden once sorar: "evet yap" / "hayir" (ya da F9 / F10).
-  Gunluk harcama siniri vardir (2 dolar, degistirilebilir). Yapay zeka hata yapabilir; gozunun onunde calistir,
-  sifre ve banka sayfalari acikken gorev verme.
+  Claude hata yapabilir; gozunun onunde calistir, sifre ve banka sayfalari acikken gorev verme.
+  Istersen "Claude uygulamasina ekle" dugmesiyle bilgisayardaki Claude uygulamasinda yazarak da kullanirsin.
+  (Eski yol da duruyor: API anahtariyla, kullandikca odemeli. Gunluk harcama siniri vardir.)
 - Program kurmak: "Jarvis, VLC kur". Once hangi paketi kuracagini sorar, "evet yap" deyince Windows'un kendi araciyla (winget) kurar.
   Windows izin penceresi acarsa bilgisayarda Evet'e basman gerekir. Steam oyunlarinda Steam'in kurulum penceresini acar.
   Ingilizce program adlarini sesle anlamasi zor olabilir, telefondan yazmak daha saglam.
@@ -102,7 +112,9 @@ GUVENLIK
 - Yalnizca bilgisayar sayfasinda gorunen klasorlere bakar.
 - Telefondan program dosyasi (exe, bat gibi) kabul etmez.
 - Hicbir dosyayi silmez, ustune yazmaz. Kesilen video yeni dosya olur.
-- Gorev modu aciksa, bir gorev surerken ekran goruntuleri yapay zekaya gider. Kapaliyken ekran goruntusu hicbir yere gitmez.
+- Claude bagliysa hazir komut olmayan sozlerin yazisi Claude'a gider (sesin gitmez). Ekran goruntusu yalnizca bir gorev
+  surerken ya da ekrandaki bir seyi sordugunda gider. Baglanti kapaliyken ikisi de hicbir yere gitmez.
+- Claude baglantisi yalnizca bu bilgisayarin icinden ve gizli bir jetonla calisir; telefondan ya da agdan kullanilamaz.
 - Internetten bir sey sordugunda disari yalnizca sordugun soz gider (arama sitelerine). Baska hicbir sey gitmez.
 - Dosyalar internete cikmaz. Sesle konusursan sesin yaziya cevrilmesini telefonun tarayicisi yapar
   (Chrome'da Google, iPhone'da Apple).

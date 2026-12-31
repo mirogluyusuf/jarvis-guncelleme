@@ -1,19 +1,20 @@
 {
- "surum": "1.5",
+ "surum": "1.6",
  "notlar": [
-  "Claude’u bağla: ayrı anahtar olmadan, kendi Claude hesabınla. “Jarvis, görev …” deyince Claude ekranı görüp bilgisayarı kullanır",
-  "Bilgisayar sayfasında “Claude’u bağla” bölümünden açılır; Esc durdurur, önemli işlerden önce sorar"
+  "Artık normal konuş: Claude bağlıysa soruları cevaplar, “peki …” diye devam edersin, serbest sözleri komuta çevirir, internete kendi bakar",
+  "“Ekranda ne yazıyor”, “bu hatayı açıkla” dersen ekrana bakıp cevaplar",
+  "Göreve ad ver: “buna haftalık temizlik de”"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15219712,
-   "sha256": "351a633ef8e0d6831128c51544a83fa69792a5a576e5bb79e53bdec47f32594d"
+   "boy": 15267840,
+   "sha256": "ab35e998697553aed59e8ca846f495b79f759d8c46149546f0bc4615a0c9b304"
   },
   {
    "yol": "OKU.txt",
-   "boy": 9632,
-   "sha256": "627b28eb6af99f6bb9e48540ae68f91aaac7d9a32924277af659a067ac4d34e9"
+   "boy": 10367,
+   "sha256": "0575be7235d72cfc5c5e1bdcd7f4bb095524091924b616723a7deefc18a09fb2"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
