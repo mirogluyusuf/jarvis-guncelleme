@@ -1,15 +1,15 @@
 {
- "surum": "2.2.1",
+ "surum": "2.2.2",
  "notlar": [
+  "Müzik düğmeleri (durdur, sonraki, önceki) düzeldi; olmadıysa artık doğrusunu söylüyor",
   "Sayfanın en üstünde: Jarvis seni duyuyor mu, ne duyuyor, tek düğmeyle dinlemeyi aç",
-  "Jarvis’in kendi doğal sesi: “sesini indir” de",
-  "Konuşurken “Jarvis sus” deyince susar"
+  "Jarvis’in kendi doğal sesi: “sesini indir” de"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15997952,
-   "sha256": "5b2e5d196ca85a051e21659169e4bf1c8fb1918b5f54ee7eb792e57bf946d67d"
+   "boy": 16016896,
+   "sha256": "5836daa77602f8d64e9d9fa0709339ad38abda332f71d42281551a39df211a57"
   },
   {
    "yol": "OKU.txt",
