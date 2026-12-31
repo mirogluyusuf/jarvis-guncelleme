@@ -1,15 +1,15 @@
 {
- "surum": "2.2",
+ "surum": "2.2.1",
  "notlar": [
-  "Jarvis’in kendi doğal sesi: “sesini indir” de (145 MB, bir kez)",
-  "Konuşurken “Jarvis sus” deyince susar",
-  "Uzun videolarda tekrar kesme ve Shorts hızlandı; Shorts’ta tekrarlar da atılır"
+  "Sayfanın en üstünde: Jarvis seni duyuyor mu, ne duyuyor, tek düğmeyle dinlemeyi aç",
+  "Jarvis’in kendi doğal sesi: “sesini indir” de",
+  "Konuşurken “Jarvis sus” deyince susar"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 15992832,
-   "sha256": "04264c3a81f35bec92fc87b2c88fdb40d705edf3599e2bb125de689245a93eef"
+   "boy": 15997952,
+   "sha256": "5b2e5d196ca85a051e21659169e4bf1c8fb1918b5f54ee7eb792e57bf946d67d"
   },
   {
    "yol": "OKU.txt",
