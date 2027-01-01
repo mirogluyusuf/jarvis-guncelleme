@@ -1,19 +1,20 @@
 {
- "surum": "2.7",
+ "surum": "2.8",
  "notlar": [
-  "Mikrofonu kendim seçiyorum: bluetooth hoparlör yerine bilgisayarın kendi mikrofonu",
-  "Yeni mikrofon takınca kendim geçiyorum, ses gelmeyeni atlıyorum"
+  "Yanlış anlarsam “Şunu mu dedin?” diye soruyorum; dokun, yapayım ve öğreneyim",
+  "İstersen yeni sürümü kendim kurarım (Güncelleme bölümünden aç)",
+  "Bluetooth mikrofonu Windows'un kaydından kesin tanıyorum"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16115200,
-   "sha256": "58afea7510df0af1c9710063990d8f33e7c622b5a713f7e77580c382ede7d4e6"
+   "boy": 16132096,
+   "sha256": "be14628cdbeeaca344a03e3ed8181ac21b6e0755c7ea1681207f7edf498dcbf1"
   },
   {
    "yol": "OKU.txt",
-   "boy": 13688,
-   "sha256": "d414fefe63953bfc84823fe562d31c7033191ad34a804a899d0d1b41cf6f2538"
+   "boy": 13888,
+   "sha256": "2b8589df8bba0104ebecd4f25895e7328592f75ed240f8d8b458aad0563c4304"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

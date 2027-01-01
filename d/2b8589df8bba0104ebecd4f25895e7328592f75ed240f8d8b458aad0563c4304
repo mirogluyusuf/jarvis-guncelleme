@@ -1,4 +1,4 @@
-JARVIS 2.1 - sesle ve telefondan bilgisayar kullanma
+JARVIS 2.8 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -29,6 +29,10 @@ BILGISAYAR BASINDA SESLE
 - Google kulagi (istege bagli, sayfadan acilir): yalnizca konusma tusu basiliyken soylediklerin yaziya cevrilmek icin
   Google'a (Edge'de Microsoft'a) gider. Sayfa Chrome ya da Edge'de acik kalmali. Kapaliyken sesin bilgisayardan cikmaz.
   Konusma tusunu sayfadan degistirebilirsin (sag Ctrl, F8, F9, sag Shift, Pause).
+- Mikrofonu Jarvis secer: bluetooth hoparlorun mikrofonu yerine bilgisayarin kendi ya da USB mikrofonunu kullanir;
+  yenisi takilinca kendisi gecer. Sayfadan elle de secebilirsin.
+- Yanlis anlayinca "Sunu mu dedin?" diye sorar; dogrusuna dokun ya da yaz. Hem yapar hem ogrenir.
+- Kendini guncelleme: sayfadaki "Yeni surumu kendin kur" kutusunu isaretle (baslangicta kapalidir).
 - Beni anlamiyorsa: sayfanin en ustunden baska mikrofon sec; "Son duydugunu dinlet" ile sesinin bana nasil geldigini dinle.
   Bu ses yalnizca bellekte durur, diske yazilmaz, hicbir yere gonderilmez.
 - Sarki: "Tarkan sarkisi ac", "Sezen Aksu cal", "muzik ac": YouTube'da bulur ve acar.
