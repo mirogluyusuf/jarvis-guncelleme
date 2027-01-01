@@ -1,20 +1,20 @@
 {
- "surum": "3.5",
+ "surum": "4.0",
  "notlar": [
-  "Claude'u tek düğmeyle bağla: kurar, giriş penceresini açar, bağlar",
-  "Bağlayınca kalıp yok: istediğin gibi konuş, ne istediğini Claude anlar",
-  "Netflix, Trendyol, harita, istediğin site: adını söylemen yeter"
+  "Claude artık işi kendisi yapıyor: istediğin gibi söyle, dosyanı bulur, taşır, açar, okur, ekranı kullanır",
+  "Eski kalıplar araya girmiyor; yalnızca kısa kesin komutlar anında yapılır",
+  "Silmeden önce hep sorar. Durdurmak için Esc ya da dur"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16745472,
-   "sha256": "c79a06ea2798718ab452545b227203806e184f5d571bd8509b0be40d05f18ce6"
+   "boy": 16839680,
+   "sha256": "632eb452fa533e7fdfb48431b7c5cf3fb36bb3f97150d98609f45d62545efcfc"
   },
   {
    "yol": "OKU.txt",
-   "boy": 14537,
-   "sha256": "d7c4cc3054d892ccd157234f2e7a2b348a534d7e5213704759ef17b41e9fce5c"
+   "boy": 14772,
+   "sha256": "3850d66eee2eeb7908e1afdc7115f1f94d889b1678d6db6ae854d667c65a707b"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
