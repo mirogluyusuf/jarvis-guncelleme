@@ -1,19 +1,19 @@
 {
- "surum": "2.6",
+ "surum": "2.7",
  "notlar": [
-  "Telefondan dikteyle söylediklerini anlıyor: sondaki nokta artık engel değil",
-  "Doğal konuş: “bana bir şarkı açar mısın”, “WhatsApp'ı açsana”"
+  "Mikrofonu kendim seçiyorum: bluetooth hoparlör yerine bilgisayarın kendi mikrofonu",
+  "Yeni mikrofon takınca kendim geçiyorum, ses gelmeyeni atlıyorum"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16106496,
-   "sha256": "3817b12c6513f5331b2d5a8ccde79193b7f390f6d7bf37436454eb138b1f2f60"
+   "boy": 16115200,
+   "sha256": "58afea7510df0af1c9710063990d8f33e7c622b5a713f7e77580c382ede7d4e6"
   },
   {
    "yol": "OKU.txt",
-   "boy": 13506,
-   "sha256": "15ba8585904101f442dd1c2dc855f073182324c2270607effcab32037d486ba3"
+   "boy": 13688,
+   "sha256": "d414fefe63953bfc84823fe562d31c7033191ad34a804a899d0d1b41cf6f2538"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
