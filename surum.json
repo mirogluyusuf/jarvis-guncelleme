@@ -1,20 +1,20 @@
 {
- "surum": "2.3",
+ "surum": "2.4",
  "notlar": [
-  "Çok daha iyi duyuyor: gürültülü ve yankılı odada iki kulakla dinliyor",
-  "Sağ Ctrl’ye basılı tut, “Jarvis” demeden konuş",
-  "Şarkı: “Tarkan şarkısı aç”, “Sezen Aksu çal”, “müzik aç”"
+  "Kötü mikrofonda da cümlenin tamamını duyuyor, yarısında kesmiyor",
+  "Sağ Ctrl: basılı tut, konuş, bırak",
+  "Hangi mikrofonu dinlediğini sayfada gör ve değiştir; son duyduğunu kendin dinle"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16039424,
-   "sha256": "4babc6e985ffaa73ab2198d816b92672f0771bdca44ec54accdc7889e1befc55"
+   "boy": 16073216,
+   "sha256": "9beaed54586c434b5bc28a53fe34dea9f78c5fc7760bf8469a4c0b2588510136"
   },
   {
    "yol": "OKU.txt",
-   "boy": 12884,
-   "sha256": "fde261c67b8fb9915935e581893695a41be8e6b10715f93595cec66decccc23c"
+   "boy": 13085,
+   "sha256": "532c42d095d8475ae09b014307ca7028374f7e435e9cf849f48123714aa867c0"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

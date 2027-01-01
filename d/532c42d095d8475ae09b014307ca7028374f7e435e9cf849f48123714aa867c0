@@ -24,6 +24,10 @@ BILGISAYAR BASINDA SESLE
   Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
   Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
   Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+- Adini soylemeden: sag Ctrl tusuna basili tut, konus, birak. Gurultulu odada en saglam yol budur.
+- Beni anlamiyorsa: sayfanin en ustunden baska mikrofon sec; "Son duydugunu dinlet" ile sesinin bana nasil geldigini dinle.
+  Bu ses yalnizca bellekte durur, diske yazilmaz, hicbir yere gonderilmez.
+- Sarki: "Tarkan sarkisi ac", "Sezen Aksu cal", "muzik ac": YouTube'da bulur ve acar.
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
   Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
@@ -142,6 +146,6 @@ GUVENLIK
 - Ortak ya da misafir Wi-Fi'da acma. Jarvis saatin yanindaki simgede durur. Kapatmak icin simgeye sag tikla, Cikis de.
 
 Kullanilan acik kaynak: Vosk ses tanima ve kucuk Turkce modeli (alphacephei.com/vosk), sherpa-onnx (github.com/k2-fsa/sherpa-onnx, Apache 2.0),
-ONNX Runtime (Microsoft, MIT), zipformer-asr-turkish-v1 modeli (huggingface.co/oayk/zipformer-asr-turkish-v1, Apache 2.0), Saira yazi tipi.
+ONNX Runtime (Microsoft, MIT), zipformer-asr-turkish-v1 ve v2 modelleri (huggingface.co/oayk, Apache 2.0), Saira yazi tipi.
 
 Sesli cevap icin Windows'ta Turkce ses gerekir: Ayarlar > Zaman ve dil > Konusma > Ses ekle > Turkce.
