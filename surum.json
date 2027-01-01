@@ -1,19 +1,19 @@
 {
- "surum": "3.2",
+ "surum": "3.3",
  "notlar": [
-  "Bozuk duyduğunu artık Claude çözüyor: ne dediğini buluyor, emin değilse soruyor",
-  "Claude bağlı değilse ana ekranda söylüyor"
+  "Bluetooth hoparlörün sesi artık boğulmuyor: tarayıcı mikrofon açık tutmuyor",
+  "Google da Jarvis'in seçtiği mikrofonu dinliyor"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16713728,
-   "sha256": "9f95379076661df4f8b7d9b0835890914c9937a786c7a1b84e6ce635ae3a4bdc"
+   "boy": 16720896,
+   "sha256": "61dab80604bc6b86fe7ed7b6624f5dccd2b2290e02821d2e8077c163c95e3a27"
   },
   {
    "yol": "OKU.txt",
    "boy": 14304,
-   "sha256": "f0efab51e3db6743202764a6663d2f35d88699b00cd0ac0b5420e5a446a48c02"
+   "sha256": "5ae73da83e64d678e2c9e2eacc209b8d99d4f5c6c8eb93687fa4a29b68f555e0"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
