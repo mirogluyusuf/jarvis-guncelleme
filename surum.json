@@ -1,20 +1,20 @@
 {
- "surum": "4.0",
+ "surum": "5.0",
  "notlar": [
-  "Claude artık işi kendisi yapıyor: istediğin gibi söyle, dosyanı bulur, taşır, açar, okur, ekranı kullanır",
-  "Eski kalıplar araya girmiyor; yalnızca kısa kesin komutlar anında yapılır",
-  "Silmeden önce hep sorar. Durdurmak için Esc ya da dur"
+  "Video yapma: “son kaydımdan video yap” de, ham kayıttan bitmiş video çıkarır",
+  "Yanlış okumaları atar, görsel bulur, yazı, altyazı, kapak ve başlık hazırlar",
+  "“Üçüncü sahneye başka resim koy” de, yalnızca orayı değiştirir"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16839680,
-   "sha256": "632eb452fa533e7fdfb48431b7c5cf3fb36bb3f97150d98609f45d62545efcfc"
+   "boy": 17576960,
+   "sha256": "653cea3105a947884a0febb8eccacb0969f795cdb397312662ce5cb1c15fde84"
   },
   {
    "yol": "OKU.txt",
-   "boy": 14772,
-   "sha256": "3850d66eee2eeb7908e1afdc7115f1f94d889b1678d6db6ae854d667c65a707b"
+   "boy": 15248,
+   "sha256": "fa41a08f0c41dcc0345ba76d8a2b5b4f0ee145c3b712fd274f05ea8b616eabaa"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
