@@ -1,20 +1,20 @@
 {
- "surum": "2.4",
+ "surum": "2.5",
  "notlar": [
-  "Kötü mikrofonda da cümlenin tamamını duyuyor, yarısında kesmiyor",
-  "Sağ Ctrl: basılı tut, konuş, bırak",
-  "Hangi mikrofonu dinlediğini sayfada gör ve değiştir; son duyduğunu kendin dinle"
+  "Google kulağı: istersen sayfadan aç, tuşa basılıyken söylediklerini Google yazıya çevirir",
+  "Konuşma tuşunu seçebilirsin; sayfada da “Basılı tut, konuş” düğmesi var",
+  "“Son duyduğunu dinlet” düzeldi, tek tıkla ses raporu"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16073216,
-   "sha256": "9beaed54586c434b5bc28a53fe34dea9f78c5fc7760bf8469a4c0b2588510136"
+   "boy": 16095232,
+   "sha256": "ae58d2cd4b7ac918a00b0588ada25746712cb327a12e5860d518ad21d8718798"
   },
   {
    "yol": "OKU.txt",
-   "boy": 13085,
-   "sha256": "532c42d095d8475ae09b014307ca7028374f7e435e9cf849f48123714aa867c0"
+   "boy": 13408,
+   "sha256": "aa7a10475244e488d1599ec0cf1c010ae097e03fcbd2d64f5d415f5c63991a3c"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
