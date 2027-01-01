@@ -1,20 +1,20 @@
 {
- "surum": "2.8",
+ "surum": "3.0",
  "notlar": [
-  "Yanlış anlarsam “Şunu mu dedin?” diye soruyorum; dokun, yapayım ve öğreneyim",
-  "İstersen yeni sürümü kendim kurarım (Güncelleme bölümünden aç)",
-  "Bluetooth mikrofonu Windows'un kaydından kesin tanıyorum"
+  "Yepyeni ana ekran: film masası. Konuş, Müzik, Bilgisayar ve İşler bölümleri",
+  "Artık bilgisayardan yazarak da komut verebilirsin",
+  "Ayarlar 5 sekmeye ayrıldı"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16132096,
-   "sha256": "be14628cdbeeaca344a03e3ed8181ac21b6e0755c7ea1681207f7edf498dcbf1"
+   "boy": 16690688,
+   "sha256": "1da510af01044cd45685ed3a0590961c8d3371de5c6c20d923aa1ad6fc1c779a"
   },
   {
    "yol": "OKU.txt",
-   "boy": 13888,
-   "sha256": "2b8589df8bba0104ebecd4f25895e7328592f75ed240f8d8b458aad0563c4304"
+   "boy": 14149,
+   "sha256": "9a01379695d02e2a107194e02e9cebd7a847e32ae7cd4e00224f1bf75f1dccff"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
