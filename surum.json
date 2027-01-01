@@ -1,20 +1,19 @@
 {
- "surum": "2.5",
+ "surum": "2.6",
  "notlar": [
-  "Google kulağı: istersen sayfadan aç, tuşa basılıyken söylediklerini Google yazıya çevirir",
-  "Konuşma tuşunu seçebilirsin; sayfada da “Basılı tut, konuş” düğmesi var",
-  "“Son duyduğunu dinlet” düzeldi, tek tıkla ses raporu"
+  "Telefondan dikteyle söylediklerini anlıyor: sondaki nokta artık engel değil",
+  "Doğal konuş: “bana bir şarkı açar mısın”, “WhatsApp'ı açsana”"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16095232,
-   "sha256": "ae58d2cd4b7ac918a00b0588ada25746712cb327a12e5860d518ad21d8718798"
+   "boy": 16106496,
+   "sha256": "3817b12c6513f5331b2d5a8ccde79193b7f390f6d7bf37436454eb138b1f2f60"
   },
   {
    "yol": "OKU.txt",
-   "boy": 13408,
-   "sha256": "aa7a10475244e488d1599ec0cf1c010ae097e03fcbd2d64f5d415f5c63991a3c"
+   "boy": 13506,
+   "sha256": "15ba8585904101f442dd1c2dc855f073182324c2270607effcab32037d486ba3"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
