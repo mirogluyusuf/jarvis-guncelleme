@@ -1,20 +1,20 @@
 {
- "surum": "5.0",
+ "surum": "6.0",
  "notlar": [
-  "Video yapma: “son kaydımdan video yap” de, ham kayıttan bitmiş video çıkarır",
-  "Yanlış okumaları atar, görsel bulur, yazı, altyazı, kapak ve başlık hazırlar",
-  "“Üçüncü sahneye başka resim koy” de, yalnızca orayı değiştirir"
+  "Atölye: hazır aracı olmayan işi de iste, Claude gereken programı kendisi yazıp yapar",
+  "İşe yarayan programı saklar, alışkanlıklarını aklında tutar",
+  "Silen, gönderen, sistemi değiştiren programdan önce sorar; dosyaların yedeğini alır"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 17576960,
-   "sha256": "653cea3105a947884a0febb8eccacb0969f795cdb397312662ce5cb1c15fde84"
+   "boy": 17661952,
+   "sha256": "fd3e6b6b9847151d132643e2d3af3f79cbf75b4c7b86c66b3e670d0af3c67fa0"
   },
   {
    "yol": "OKU.txt",
-   "boy": 15248,
-   "sha256": "fa41a08f0c41dcc0345ba76d8a2b5b4f0ee145c3b712fd274f05ea8b616eabaa"
+   "boy": 15520,
+   "sha256": "d978c09678a40b203f480a962b9599a642964b06f96b6e493cbc5fbda4a13210"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",

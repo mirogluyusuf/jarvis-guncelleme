@@ -1,4 +1,4 @@
-JARVIS 4.0 - sesle ve telefondan bilgisayar kullanma
+JARVIS 6.0 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -33,6 +33,13 @@ BILGISAYAR BASINDA SESLE
   yenisi takilinca kendisi gecer. Sayfadan elle de secebilirsin.
 - Ana ekran: saatin yanindaki simgeye tikla. Konus, Muzik, Bilgisayar ve Isler bolumleri arasinda gezer; komutu yaz ya da soyle.
   Ayarlar sag alttaki dugmede. Arkada kalinca yavaslar, kuculunce tamamen durur; bilgisayari yormaz.
+- Atolye: hazir araci olmayan isi de iste. Claude gereken programi kendisi yazip calistirir, ise yarayani saklar.
+  Silen, gonderen, sistemi degistiren programdan once sorar. Yedekler ve ara dosyalar: Belgeler\Jarvis atolyesi.
+  Kapatmak icin: Ayarlar, Claude, Atolye.
+- Video yapma: "son kaydimdan video yap" de. Yanlis okumalari ve bosluklari atar, sesi duzeltir, gorsel bulur, kurgular,
+  altyazi, muzik, kapak, baslik ve kaynak listesi hazirlar. Kendi resimlerin icin: "resimleri Tatil klasorunden al".
+  Begenmedigin yeri soyle: "ucuncu sahneye baska resim koy". Durdurmak icin "filmi durdur". ffmpeg gerekir.
+  Internetten gelen gorseller acik lisansli ya da telif kisiti bilinmeyenlerdir; kaynaklar.txt dosyasini aciklamaya yapistir.
 - Claude baglandiginda isi kendisi yapar: "masaustundeki ekran goruntulerini bir klasore topla", "elektrige ne kadar
   odemisiz bak" gibi istedigin gibi konus. Silmeden once hep sorar. Durdurmak icin Esc ya da "dur".
   Dosya adlarin, is icin okudugu belgeler ve gerekirse ekran goruntun kendi Claude hesabina gider, sesin gitmez.
