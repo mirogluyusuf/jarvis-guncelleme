@@ -1,19 +1,19 @@
 {
- "surum": "3.3",
+ "surum": "3.4",
  "notlar": [
-  "Bluetooth hoparlörün sesi artık boğulmuyor: tarayıcı mikrofon açık tutmuyor",
-  "Google da Jarvis'in seçtiği mikrofonu dinliyor"
+  "Film, dizi, oyun, maç: “Avengers Doomsday'i aç” de, yarım yamalak duysa da bulup açıyor",
+  "Seni kimin duyduğunu yazıyor: Google mı, kendi kulağı mı"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16720896,
-   "sha256": "61dab80604bc6b86fe7ed7b6624f5dccd2b2290e02821d2e8077c163c95e3a27"
+   "boy": 16731648,
+   "sha256": "6ddd159898deb51825237ca4954b655e082fc804a3f402ba766f6610cc4fca94"
   },
   {
    "yol": "OKU.txt",
    "boy": 14304,
-   "sha256": "5ae73da83e64d678e2c9e2eacc209b8d99d4f5c6c8eb93687fa4a29b68f555e0"
+   "sha256": "222ead7386de74aea1c53834223bdf238de9d56efef8dc503990512a78149d9d"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
