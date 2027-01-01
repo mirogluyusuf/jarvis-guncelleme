@@ -1,20 +1,20 @@
 {
- "surum": "3.0",
+ "surum": "3.1",
  "notlar": [
-  "Yepyeni ana ekran: film masası. Konuş, Müzik, Bilgisayar ve İşler bölümleri",
-  "Artık bilgisayardan yazarak da komut verebilirsin",
-  "Ayarlar 5 sekmeye ayrıldı"
+  "Şarkıcı adlarını bozuk seste bile çok daha iyi duyuyor: “Ahmet Kaya'nın bir şarkısını aç”",
+  "Yanlış anlayınca “Sesimi dinlet”: sesin bana nasıl geldiğini kendin duy",
+  "Ses patlıyor ya da kopuyorsa bunu söylüyor"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16690688,
-   "sha256": "1da510af01044cd45685ed3a0590961c8d3371de5c6c20d923aa1ad6fc1c779a"
+   "boy": 16702976,
+   "sha256": "e414daaea3da644e511abe55c76f180981ba5d0eba51238dee9b179ffe220032"
   },
   {
    "yol": "OKU.txt",
    "boy": 14149,
-   "sha256": "9a01379695d02e2a107194e02e9cebd7a847e32ae7cd4e00224f1bf75f1dccff"
+   "sha256": "9e9330c28e3e45a7f43fe4a1ef570102520f3b0abc937bf006cd06c924f0e70b"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
