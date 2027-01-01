@@ -1,20 +1,19 @@
 {
- "surum": "3.1",
+ "surum": "3.2",
  "notlar": [
-  "Şarkıcı adlarını bozuk seste bile çok daha iyi duyuyor: “Ahmet Kaya'nın bir şarkısını aç”",
-  "Yanlış anlayınca “Sesimi dinlet”: sesin bana nasıl geldiğini kendin duy",
-  "Ses patlıyor ya da kopuyorsa bunu söylüyor"
+  "Bozuk duyduğunu artık Claude çözüyor: ne dediğini buluyor, emin değilse soruyor",
+  "Claude bağlı değilse ana ekranda söylüyor"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16702976,
-   "sha256": "e414daaea3da644e511abe55c76f180981ba5d0eba51238dee9b179ffe220032"
+   "boy": 16713728,
+   "sha256": "9f95379076661df4f8b7d9b0835890914c9937a786c7a1b84e6ce635ae3a4bdc"
   },
   {
    "yol": "OKU.txt",
-   "boy": 14149,
-   "sha256": "9e9330c28e3e45a7f43fe4a1ef570102520f3b0abc937bf006cd06c924f0e70b"
+   "boy": 14304,
+   "sha256": "f0efab51e3db6743202764a6663d2f35d88699b00cd0ac0b5420e5a446a48c02"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
