@@ -1,4 +1,4 @@
-JARVIS 3.3 - sesle ve telefondan bilgisayar kullanma
+JARVIS 3.5 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -33,6 +33,8 @@ BILGISAYAR BASINDA SESLE
   yenisi takilinca kendisi gecer. Sayfadan elle de secebilirsin.
 - Ana ekran: saatin yanindaki simgeye tikla. Konus, Muzik, Bilgisayar ve Isler bolumleri arasinda gezer; komutu yaz ya da soyle.
   Ayarlar sag alttaki dugmede. Arkada kalinca yavaslar, kuculunce tamamen durur; bilgisayari yormaz.
+- Claude: ana ekrandaki "Claude'u bagla" dugmesine bas; kurar, giris penceresini acar, baglar. Sonra kalip yok, istedigin gibi konus.
+  Anlamadigi sozlerin yazisi ve programlarinin adlari kendi Claude hesabina gider, sesin gitmez.
 - Claude bagliyken bozuk duyulan sozu Claude cozer: kulaklarin yazdiklari (ses degil, yalnizca yazi) ona gider,
   ne dedigini bulur; emin degilse sorar.
 - Yanlis anlayinca "Sunu mu dedin?" diye sorar; dogrusuna dokun ya da yaz. Hem yapar hem ogrenir.

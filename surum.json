@@ -1,19 +1,20 @@
 {
- "surum": "3.4",
+ "surum": "3.5",
  "notlar": [
-  "Film, dizi, oyun, maç: “Avengers Doomsday'i aç” de, yarım yamalak duysa da bulup açıyor",
-  "Seni kimin duyduğunu yazıyor: Google mı, kendi kulağı mı"
+  "Claude'u tek düğmeyle bağla: kurar, giriş penceresini açar, bağlar",
+  "Bağlayınca kalıp yok: istediğin gibi konuş, ne istediğini Claude anlar",
+  "Netflix, Trendyol, harita, istediğin site: adını söylemen yeter"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 16731648,
-   "sha256": "6ddd159898deb51825237ca4954b655e082fc804a3f402ba766f6610cc4fca94"
+   "boy": 16745472,
+   "sha256": "c79a06ea2798718ab452545b227203806e184f5d571bd8509b0be40d05f18ce6"
   },
   {
    "yol": "OKU.txt",
-   "boy": 14304,
-   "sha256": "222ead7386de74aea1c53834223bdf238de9d56efef8dc503990512a78149d9d"
+   "boy": 14537,
+   "sha256": "d7c4cc3054d892ccd157234f2e7a2b348a534d7e5213704759ef17b41e9fce5c"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
