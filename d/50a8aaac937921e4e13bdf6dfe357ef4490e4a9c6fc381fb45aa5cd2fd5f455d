@@ -1,4 +1,4 @@
-JARVIS 6.0 - sesle ve telefondan bilgisayar kullanma
+JARVIS 6.2 - sesle ve telefondan bilgisayar kullanma
 
 KURULUM (bir kez)
 1. Jarvis.exe'ye cift tikla. Eksik dosyalarini kendisi indirir, masaustune simgesini koyar ve acilir. Yonetici izni istemez.
@@ -23,7 +23,7 @@ BILGISAYAR BASINDA SESLE
 - Is ogretmek: "Jarvis, beni izle" de, isi yap, "Jarvis, izlemeyi bitir" de, "Jarvis, buna ... de" diye adini koy.
   Adini soyleyince aynisini yapar. Esc'e basarsan ya da fareyi oynatirsan durur.
   Yalnizca tiklamalari ve kisayollari kaydeder. Yazdigin yazilari kaydetmez (Premiere ve CapCut'ta tek harfli kisayollar haric).
-  Duzeltmek ya da silmek icin bilgisayar sayfasinda "Ogrettiklerin" bolumu var.
+  Silmek icin: Ayarlar, "Seninle ilgili".
 - Adini soylemeden: sag Ctrl tusuna basili tut, konus, birak. Gurultulu odada en saglam yol budur.
 - Telefondan konusarak: "Yaz" kutusuna dokun, iPhone klavyesindeki mikrofona bas, soyle, gonder.
 - Google kulagi (istege bagli, sayfadan acilir): yalnizca konusma tusu basiliyken soylediklerin yaziya cevrilmek icin
@@ -35,7 +35,7 @@ BILGISAYAR BASINDA SESLE
   Ayarlar sag alttaki dugmede. Arkada kalinca yavaslar, kuculunce tamamen durur; bilgisayari yormaz.
 - Atolye: hazir araci olmayan isi de iste. Claude gereken programi kendisi yazip calistirir, ise yarayani saklar.
   Silen, gonderen, sistemi degistiren programdan once sorar. Yedekler ve ara dosyalar: Belgeler\Jarvis atolyesi.
-  Kapatmak icin: Ayarlar, Claude, Atolye.
+  Kapatmak icin: Ayarlar, Claude.
 - Video yapma: "son kaydimdan video yap" de. Yanlis okumalari ve bosluklari atar, sesi duzeltir, gorsel bulur, kurgular,
   altyazi, muzik, kapak, baslik ve kaynak listesi hazirlar. Kendi resimlerin icin: "resimleri Tatil klasorunden al".
   Begenmedigin yeri soyle: "ucuncu sahneye baska resim koy". Durdurmak icin "filmi durdur". ffmpeg gerekir.
@@ -47,13 +47,13 @@ BILGISAYAR BASINDA SESLE
 - Claude bagliyken bozuk duyulan sozu Claude cozer: kulaklarin yazdiklari (ses degil, yalnizca yazi) ona gider,
   ne dedigini bulur; emin degilse sorar.
 - Yanlis anlayinca "Sunu mu dedin?" diye sorar; dogrusuna dokun ya da yaz. Hem yapar hem ogrenir.
-- Kendini guncelleme: sayfadaki "Yeni surumu kendin kur" kutusunu isaretle (baslangicta kapalidir).
+- Kendini guncelleme: kendiliginden olur, isin varsa bitmesini bekler. Istemezsen Ayarlar'da "Kendini guncellesin"i kapat.
 - Beni anlamiyorsa: sayfanin en ustunden baska mikrofon sec; "Son duydugunu dinlet" ile sesinin bana nasil geldigini dinle.
   Bu ses yalnizca bellekte durur, diske yazilmaz, hicbir yere gonderilmez.
 - Sarki: "Tarkan sarkisi ac", "Sezen Aksu cal", "muzik ac": YouTube'da bulur ve acar.
 - Brifing: "Jarvis, uyan" de. Tam ekran panel acilir; saat, hava, doviz, hatirlatmalar, bilgisayarin durumu,
   son dosyalarin, notlarin ve kanalinin son videolari sesli anlatilir. Esc kapatir.
-  Sehrini ve YouTube kanalini bilgisayar sayfasindaki "Brifing" bolumune yaz. Buyuk kutuda dosyalar mi kanal mi dursun, oradan sec.
+  Sehrini ve YouTube kanalini Ayarlar'da "Seninle ilgili" satirina yaz.
 - Video: "bu videodaki sessizlikleri kes", "son videonun altyazisini cikar" (.srt dosyasi), "bu video icin baslik ve
   aciklama yaz", "bu videodan kapak icin kare sec". Aslina dokunmaz, yanina yeni dosya yazar. Video bilgisayardan cikmaz;
   altyaziyi duzeltmek ve baslik yazmak icin yalnizca konusmanin yazisi Claude'a gider. ffmpeg gerekir.
@@ -83,7 +83,7 @@ BILGISAYAR BASINDA SESLE
 - Goreve ad vermek: gorev bitince "buna haftalik temizlik de"; sonra "Jarvis, haftalik temizlik yap".
 - Gorev (Claude'u baglayinca): "Jarvis, gorev masaustundeki resimleri bir klasore topla". Claude ekrani Jarvis'in gozuyle
   gorur, fareyi ve klavyeyi Jarvis'in eliyle kullanir; bildigi komutlarin disindaki isleri de yapar.
-  Baglamak icin: bilgisayar sayfasinda "Claude'u bagla" bolumu. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
+  Baglamak icin: Ayarlar'da Claude satirindaki "Bagla" dugmesi. Ayri anahtar ya da ayri odeme gerekmez, kendi Claude
   hesabinla (aboneliginle) calisir. Bilgisayarda Claude Code kurulu ve hesabina giris yapilmis olmali; sayfadaki
   dugmeler ikisini de yapar. Jarvis hesabinin giris bilgilerine dokunmaz, yalnizca Claude Code'u calistirir.
   Gorev surerken ekran goruntulerin Claude'a (Anthropic'e) gider.

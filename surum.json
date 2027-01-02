@@ -1,18 +1,19 @@
 {
- "surum": "6.1",
+ "surum": "6.2",
  "notlar": [
-  "Ayarlar sadeleşti: tek sayfa, her ayar tek satır, Kaydet düğmesi yok"
+  "Kendini kendi günceller, işin varsa bitmesini bekler",
+  "Video yapılırken güncelleme araya girmez"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 17649152,
-   "sha256": "993e5346b1097c1bdace37bf307134a535d3ad668c8764474c4393b54040c133"
+   "boy": 17654784,
+   "sha256": "21f6f39378686248c1a2645d8f56dd29ee28b5a95f2c01dfc9ec4c638a33b600"
   },
   {
    "yol": "OKU.txt",
-   "boy": 15408,
-   "sha256": "d1cd2b88bfc55721329cf2ea55c388c1b00d281d61f0a07024b930672114946a"
+   "boy": 15437,
+   "sha256": "50a8aaac937921e4e13bdf6dfe357ef4490e4a9c6fc381fb45aa5cd2fd5f455d"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
