@@ -1,20 +1,18 @@
 {
- "surum": "6.0",
+ "surum": "6.1",
  "notlar": [
-  "Atölye: hazır aracı olmayan işi de iste, Claude gereken programı kendisi yazıp yapar",
-  "İşe yarayan programı saklar, alışkanlıklarını aklında tutar",
-  "Silen, gönderen, sistemi değiştiren programdan önce sorar; dosyaların yedeğini alır"
+  "Ayarlar sadeleşti: tek sayfa, her ayar tek satır, Kaydet düğmesi yok"
  ],
  "dosyalar": [
   {
    "yol": "Jarvis.exe",
-   "boy": 17661952,
-   "sha256": "fd3e6b6b9847151d132643e2d3af3f79cbf75b4c7b86c66b3e670d0af3c67fa0"
+   "boy": 17649152,
+   "sha256": "993e5346b1097c1bdace37bf307134a535d3ad668c8764474c4393b54040c133"
   },
   {
    "yol": "OKU.txt",
-   "boy": 15520,
-   "sha256": "d978c09678a40b203f480a962b9599a642964b06f96b6e493cbc5fbda4a13210"
+   "boy": 15408,
+   "sha256": "d1cd2b88bfc55721329cf2ea55c388c1b00d281d61f0a07024b930672114946a"
   },
   {
    "yol": "kulak/keskin/bpe.vocab",
